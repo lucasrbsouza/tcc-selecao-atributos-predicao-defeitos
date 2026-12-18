@@ -24,7 +24,16 @@ CF = 'wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc ma
 JF = 'la ld nf nd ns ent ndev age nuc aexp arexp asexp'.split()
 VERSIONS = {'ant': '1.7', 'camel': '1.6', 'ivy': '2.0', 'jedit': '4.3', 'log4j': '1.2',
             'lucene': '2.4', 'synapse': '1.2', 'velocity': '1.6', 'xalan': '2.7', 'xerces': '1.4'}
-SEEDS = [101, 202, 303, 404, 505]
+SEEDS_DEFENDIDA = [101, 202, 303, 404, 505]
+
+def seeds_final():
+    reg = json.loads((ROOT / 'seeds_final.json').read_text())
+    seeds = [int(c.generate_state(1, dtype=np.uint32)[0])
+             for c in np.random.SeedSequence(int(reg['entropy'])).spawn(5)]
+    assert seeds == reg['seeds'], 'seeds_final.json inconsistente'
+    return seeds
+
+SEEDS = SEEDS_DEFENDIDA if os.environ.get('TCC_SEMENTES') == 'defendida' else seeds_final()
 MODELS = ['LR', 'RF', 'SVM']
 FAMILY = {'apache/hadoop': 'hadoop', 'apache/hadoop-hdfs': 'hadoop', 'apache/hadoop-mapreduce': 'hadoop'}
 EPS = 1e-12

@@ -4,8 +4,11 @@ Unidades e agregação seguem a QP2: projetos (classes) ou famílias (commits); 
 Para cada método: ΔMCC = MCC(método) − MCC(todos os atributos), Wilcoxon pareado unilateral (deslocamento
 positivo) e correção de Holm sobre as seis combinações do método. A comparação direta entre métodos de seleção
 (método − HC) é descritiva (mediana e contagem de sinais), para não multiplicar testes confirmatórios.
+
+Uso: python analyze_alternatives.py [results]
+Lê <results>/tasks e <results>/alternatives/tasks; grava em <results>/alternatives/analysis.
 """
-import json
+import json, sys
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -13,7 +16,8 @@ from scipy.stats import wilcoxon
 from analyze import rank_biserial, holm, MODELS
 
 ROOT = Path(__file__).resolve().parent
-RES = ROOT / 'results'; ALT = RES / 'alternatives'; OUT = ALT / 'analysis'; OUT.mkdir(parents=True, exist_ok=True)
+RES = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / 'results'
+ALT = RES / 'alternatives'; OUT = ALT / 'analysis'; OUT.mkdir(parents=True, exist_ok=True)
 METHODS = {'hc': 'Hill Climbing', 'filter': 'Filtro F', 'l1': 'L1'}
 
 def unit_rows(scenario, fold, block):

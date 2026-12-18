@@ -1,0 +1,14 @@
+{
+  "entropy": "154058299139202740450425451780224458506",
+  "seeds": [
+    816404868,
+    4243663886,
+    3421842211,
+    3782077083,
+    2584100470
+  ],
+  "method": "numpy.random.SeedSequence() sem argumento (128 bits de entropia do sistema operacional); sementes = [int(c.generate_state(1, dtype=np.uint32)[0]) for c in ss.spawn(5)]",
+  "date": "2026-12-18T11:41:39-03:00",
+  "python": "3.13.13",
+  "numpy": "2.3.5"
+}
