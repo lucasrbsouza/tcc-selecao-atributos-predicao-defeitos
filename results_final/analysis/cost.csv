@@ -1,0 +1,7 @@
+scenario,model,searches,evaluations_mean,search_hours_total,warnings_total
+classes,LR,50,280.62,0.235,0
+classes,RF,50,239.04,5.931,0
+classes,SVM,50,279.24,0.225,0
+commits,LR,5,164.0,0.065,0
+commits,RF,5,125.8,6.4,0
+commits,SVM,5,157.2,0.075,0
