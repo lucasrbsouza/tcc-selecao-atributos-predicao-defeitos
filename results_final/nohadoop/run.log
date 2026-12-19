@@ -1,0 +1,18 @@
+### 2026-12-18T19:27:43-03:00 início: TCC_SEMENTES=final python run_nohadoop.py --out results_final/nohadoop --workers 2 (dentro de systemd-inhibit --what=sleep:idle)
+15 tarefas; 0 já concluídas; 15 a executar
+[1/15] commits__temporal__RF__816404868.json done 2910s (decorrido 48.5 min)
+[2/15] commits__temporal__RF__4243663886.json done 5468s (decorrido 91.2 min)
+[3/15] commits__temporal__RF__3421842211.json done 3623s (decorrido 108.9 min)
+[4/15] commits__temporal__RF__3782077083.json done 4602s (decorrido 167.9 min)
+[5/15] commits__temporal__LR__816404868.json done 47s (decorrido 168.6 min)
+[6/15] commits__temporal__LR__4243663886.json done 33s (decorrido 169.2 min)
+[7/15] commits__temporal__LR__3421842211.json done 36s (decorrido 169.8 min)
+[8/15] commits__temporal__LR__3782077083.json done 50s (decorrido 170.6 min)
+[9/15] commits__temporal__LR__2584100470.json done 42s (decorrido 171.3 min)
+[10/15] commits__temporal__SVM__816404868.json done 55s (decorrido 172.3 min)
+[11/15] commits__temporal__SVM__4243663886.json done 39s (decorrido 172.9 min)
+[12/15] commits__temporal__SVM__3421842211.json done 42s (decorrido 173.6 min)
+[13/15] commits__temporal__SVM__3782077083.json done 60s (decorrido 174.6 min)
+[14/15] commits__temporal__SVM__2584100470.json done 45s (decorrido 175.4 min)
+[15/15] commits__temporal__RF__2584100470.json done 4870s (decorrido 190.1 min)
+### 2026-12-18T22:38:20-03:00 conferência: mesmo comando repetido -> 15 tarefas; 15 já concluídas; 0 a executar

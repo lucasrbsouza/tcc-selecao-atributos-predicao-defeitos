@@ -1,0 +1,4 @@
+analysis,model,n_units,n_positive,n_negative,median_dmcc,mean_dmcc,iqr,rank_biserial,p_greater,p_two_sided,p_less,hodges_lehmann,ci_low,ci_high,ci_conf,median_df1,median_dauc,p_holm
+g_retreinado_sem_hadoop,LR,13,9,4,0.023413,0.013318,0.056697,0.384615,0.121948,0.243896,0.891846,0.018329,-0.010728,0.039026,0.952148,-0.003336,-0.001263,0.365845
+g_retreinado_sem_hadoop,RF,13,4,9,-0.002691,-0.00341,0.022191,-0.296703,0.8302,0.375732,0.187866,-0.003042,-0.013985,0.008007,0.952148,-0.00069,-0.00178,1.0
+g_retreinado_sem_hadoop,SVM,13,5,8,-0.006947,-0.011084,0.052806,-0.186813,0.729126,0.587891,0.293945,-0.006947,-0.045329,0.023921,0.952148,-0.004857,-0.002319,1.0

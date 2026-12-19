@@ -1,0 +1,4 @@
+model,searches,distinct_subsets,size_mean,size_min,size_max,reduction_pct,validation_gain,test_gain,search_hours,max_steps,stopped_by_budget,warnings
+LR,5,1,8.0,8,8,33.333333,0.039695,0.013519,0.056755,8,0,0
+RF,5,5,9.2,7,11,23.333333,0.004663,-0.003654,5.909665,7,0,0
+SVM,5,1,5.0,5,5,58.333333,0.039336,0.00155,0.065842,9,0,0
