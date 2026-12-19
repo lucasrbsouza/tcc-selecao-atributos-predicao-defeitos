@@ -1,0 +1,1 @@
+{"scenario": "classes", "fold": "camel", "model": "RF", "seed": 3782077083, "random_state": 3782077083, "order": 2, "params": {"min_samples_leaf": 5, "max_features": 0.5}, "mcc_folds": [0.08693006960216129, 0.13505799020517922, -0.0682994653931338], "mcc": 0.05122953147140224, "seconds": 2.911222157999873, "n_warnings": 0, "warnings": []}

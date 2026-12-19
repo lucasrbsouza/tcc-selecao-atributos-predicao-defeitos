@@ -1,0 +1,1 @@
+{"scenario": "classes", "fold": "camel", "model": "SVM", "seed": null, "random_state": 816404868, "order": 2, "params": {"C": 0.1}, "mcc_folds": [0.1468373836012931, 0.1359602886017394, 0.17548384272840845], "mcc": 0.15276050497714697, "seconds": 0.09117392404004931, "n_warnings": 0, "warnings": []}

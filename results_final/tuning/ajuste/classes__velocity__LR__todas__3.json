@@ -1,0 +1,1 @@
+{"scenario": "classes", "fold": "velocity", "model": "LR", "seed": null, "random_state": 816404868, "order": 3, "params": {"C": 1}, "mcc_folds": [0.12329300332582224, 0.07465784325088581, 0.27106494454612506], "mcc": 0.15633859704094435, "seconds": 0.10570290399482474, "n_warnings": 0, "warnings": []}

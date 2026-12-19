@@ -1,0 +1,1889 @@
+{
+  "data": "2026-12-19T13:10:26",
+  "workers": 2,
+  "tarefas": 165,
+  "regra": "cada busca com 300 avaliações vezes o tempo medido no ajuste para a configuração escolhida; relógio = soma / workers + maior tarefa; variante completa se o fim previsto não passar do prazo",
+  "horas_cpu_por_modelo": {
+    "LR": 0.5374807553501645,
+    "RF": 28.052986550009035,
+    "SVM": 0.6497195509048955
+  },
+  "horas_cpu_total": 29.240186856264092,
+  "maior_tarefa_horas": 5.621741690081156,
+  "horas_relogio": 20.241835118213203,
+  "fim_previsto": "2026-12-20T09:24",
+  "prazo": "2027-01-05T00:00",
+  "variante": "completa",
+  "por_tarefa": [
+    {
+      "scenario": "commits",
+      "fold": "temporal",
+      "model": "RF",
+      "seed": 816404868,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 67.46090028097387,
+      "projected_seconds": 20238.270084292162
+    },
+    {
+      "scenario": "commits",
+      "fold": "temporal",
+      "model": "RF",
+      "seed": 2584100470,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 36.24191318702651,
+      "projected_seconds": 10872.573956107954
+    },
+    {
+      "scenario": "commits",
+      "fold": "temporal",
+      "model": "RF",
+      "seed": 3421842211,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 36.34101335797459,
+      "projected_seconds": 10902.304007392377
+    },
+    {
+      "scenario": "commits",
+      "fold": "temporal",
+      "model": "RF",
+      "seed": 3782077083,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 36.78939240099862,
+      "projected_seconds": 11036.817720299587
+    },
+    {
+      "scenario": "commits",
+      "fold": "temporal",
+      "model": "RF",
+      "seed": 4243663886,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 37.383500432013534,
+      "projected_seconds": 11215.05012960406
+    },
+    {
+      "scenario": "classes",
+      "fold": "ant",
+      "model": "RF",
+      "seed": 816404868,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 3.0504840810317546,
+      "projected_seconds": 915.1452243095264
+    },
+    {
+      "scenario": "classes",
+      "fold": "ant",
+      "model": "RF",
+      "seed": 2584100470,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.642520259018056,
+      "projected_seconds": 492.7560777054168
+    },
+    {
+      "scenario": "classes",
+      "fold": "ant",
+      "model": "RF",
+      "seed": 3421842211,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.618661119020544,
+      "projected_seconds": 485.5983357061632
+    },
+    {
+      "scenario": "classes",
+      "fold": "ant",
+      "model": "RF",
+      "seed": 3782077083,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.6241801130236126,
+      "projected_seconds": 487.2540339070838
+    },
+    {
+      "scenario": "classes",
+      "fold": "ant",
+      "model": "RF",
+      "seed": 4243663886,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 3.015435711015016,
+      "projected_seconds": 904.6307133045048
+    },
+    {
+      "scenario": "classes",
+      "fold": "camel",
+      "model": "RF",
+      "seed": 816404868,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 2.975289302994497,
+      "projected_seconds": 892.5867908983491
+    },
+    {
+      "scenario": "classes",
+      "fold": "camel",
+      "model": "RF",
+      "seed": 2584100470,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.6065973620279692,
+      "projected_seconds": 481.97920860839076
+    },
+    {
+      "scenario": "classes",
+      "fold": "camel",
+      "model": "RF",
+      "seed": 3421842211,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.5145588110317476,
+      "projected_seconds": 454.3676433095243
+    },
+    {
+      "scenario": "classes",
+      "fold": "camel",
+      "model": "RF",
+      "seed": 3782077083,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.5399520639912225,
+      "projected_seconds": 461.98561919736676
+    },
+    {
+      "scenario": "classes",
+      "fold": "camel",
+      "model": "RF",
+      "seed": 4243663886,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.581653909990564,
+      "projected_seconds": 474.4961729971692
+    },
+    {
+      "scenario": "classes",
+      "fold": "ivy",
+      "model": "RF",
+      "seed": 816404868,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.7096596210030839,
+      "projected_seconds": 512.8978863009252
+    },
+    {
+      "scenario": "classes",
+      "fold": "ivy",
+      "model": "RF",
+      "seed": 2584100470,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.755522861960344,
+      "projected_seconds": 526.6568585881032
+    },
+    {
+      "scenario": "classes",
+      "fold": "ivy",
+      "model": "RF",
+      "seed": 3421842211,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.7352235700236633,
+      "projected_seconds": 520.567071007099
+    },
+    {
+      "scenario": "classes",
+      "fold": "ivy",
+      "model": "RF",
+      "seed": 3782077083,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 3.373669744003564,
+      "projected_seconds": 1012.1009232010692
+    },
+    {
+      "scenario": "classes",
+      "fold": "ivy",
+      "model": "RF",
+      "seed": 4243663886,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 3.367106049961876,
+      "projected_seconds": 1010.1318149885628
+    },
+    {
+      "scenario": "classes",
+      "fold": "jedit",
+      "model": "RF",
+      "seed": 816404868,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.742332220019307,
+      "projected_seconds": 522.6996660057921
+    },
+    {
+      "scenario": "classes",
+      "fold": "jedit",
+      "model": "RF",
+      "seed": 2584100470,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.6776588629581966,
+      "projected_seconds": 503.29765888745897
+    },
+    {
+      "scenario": "classes",
+      "fold": "jedit",
+      "model": "RF",
+      "seed": 3421842211,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.673327265016269,
+      "projected_seconds": 501.9981795048807
+    },
+    {
+      "scenario": "classes",
+      "fold": "jedit",
+      "model": "RF",
+      "seed": 3782077083,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.6572662070393562,
+      "projected_seconds": 497.17986211180687
+    },
+    {
+      "scenario": "classes",
+      "fold": "jedit",
+      "model": "RF",
+      "seed": 4243663886,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.6435084959957749,
+      "projected_seconds": 493.05254879873246
+    },
+    {
+      "scenario": "classes",
+      "fold": "log4j",
+      "model": "RF",
+      "seed": 816404868,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 3.5343936569988728,
+      "projected_seconds": 1060.3180970996618
+    },
+    {
+      "scenario": "classes",
+      "fold": "log4j",
+      "model": "RF",
+      "seed": 2584100470,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.7614496989990585,
+      "projected_seconds": 528.4349096997175
+    },
+    {
+      "scenario": "classes",
+      "fold": "log4j",
+      "model": "RF",
+      "seed": 3421842211,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 3.5749159220140427,
+      "projected_seconds": 1072.4747766042128
+    },
+    {
+      "scenario": "classes",
+      "fold": "log4j",
+      "model": "RF",
+      "seed": 3782077083,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 3.511058323958423,
+      "projected_seconds": 1053.317497187527
+    },
+    {
+      "scenario": "classes",
+      "fold": "log4j",
+      "model": "RF",
+      "seed": 4243663886,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 3.4757079019909725,
+      "projected_seconds": 1042.7123705972917
+    },
+    {
+      "scenario": "classes",
+      "fold": "lucene",
+      "model": "RF",
+      "seed": 816404868,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.7567342040129006,
+      "projected_seconds": 527.0202612038702
+    },
+    {
+      "scenario": "classes",
+      "fold": "lucene",
+      "model": "RF",
+      "seed": 2584100470,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 3.402926534996368,
+      "projected_seconds": 1020.8779604989104
+    },
+    {
+      "scenario": "classes",
+      "fold": "lucene",
+      "model": "RF",
+      "seed": 3421842211,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 3.4146868950338103,
+      "projected_seconds": 1024.406068510143
+    },
+    {
+      "scenario": "classes",
+      "fold": "lucene",
+      "model": "RF",
+      "seed": 3782077083,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 3.4166241330094635,
+      "projected_seconds": 1024.987239902839
+    },
+    {
+      "scenario": "classes",
+      "fold": "lucene",
+      "model": "RF",
+      "seed": 4243663886,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 3.379820308997296,
+      "projected_seconds": 1013.9460926991887
+    },
+    {
+      "scenario": "classes",
+      "fold": "synapse",
+      "model": "RF",
+      "seed": 816404868,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.7533055499661714,
+      "projected_seconds": 525.9916649898514
+    },
+    {
+      "scenario": "classes",
+      "fold": "synapse",
+      "model": "RF",
+      "seed": 2584100470,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 3.9167255309876055,
+      "projected_seconds": 1175.0176592962816
+    },
+    {
+      "scenario": "classes",
+      "fold": "synapse",
+      "model": "RF",
+      "seed": 3421842211,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 3.4775132299982943,
+      "projected_seconds": 1043.2539689994883
+    },
+    {
+      "scenario": "classes",
+      "fold": "synapse",
+      "model": "RF",
+      "seed": 3782077083,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 3.512635571998544,
+      "projected_seconds": 1053.7906715995632
+    },
+    {
+      "scenario": "classes",
+      "fold": "synapse",
+      "model": "RF",
+      "seed": 4243663886,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 3.481166910030879,
+      "projected_seconds": 1044.3500730092637
+    },
+    {
+      "scenario": "classes",
+      "fold": "velocity",
+      "model": "RF",
+      "seed": 816404868,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.7841934239841066,
+      "projected_seconds": 535.258027195232
+    },
+    {
+      "scenario": "classes",
+      "fold": "velocity",
+      "model": "RF",
+      "seed": 2584100470,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.75814235501457,
+      "projected_seconds": 527.442706504371
+    },
+    {
+      "scenario": "classes",
+      "fold": "velocity",
+      "model": "RF",
+      "seed": 3421842211,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 3.5362431069952436,
+      "projected_seconds": 1060.872932098573
+    },
+    {
+      "scenario": "classes",
+      "fold": "velocity",
+      "model": "RF",
+      "seed": 3782077083,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 3.5299281000043266,
+      "projected_seconds": 1058.978430001298
+    },
+    {
+      "scenario": "classes",
+      "fold": "velocity",
+      "model": "RF",
+      "seed": 4243663886,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 3.473468370968476,
+      "projected_seconds": 1042.0405112905428
+    },
+    {
+      "scenario": "classes",
+      "fold": "xalan",
+      "model": "RF",
+      "seed": 816404868,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 2.9668803040403873,
+      "projected_seconds": 890.0640912121162
+    },
+    {
+      "scenario": "classes",
+      "fold": "xalan",
+      "model": "RF",
+      "seed": 2584100470,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.5583404350327328,
+      "projected_seconds": 467.50213050981984
+    },
+    {
+      "scenario": "classes",
+      "fold": "xalan",
+      "model": "RF",
+      "seed": 3421842211,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.5687042230274528,
+      "projected_seconds": 470.61126690823585
+    },
+    {
+      "scenario": "classes",
+      "fold": "xalan",
+      "model": "RF",
+      "seed": 3782077083,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 3.0044520479859784,
+      "projected_seconds": 901.3356143957935
+    },
+    {
+      "scenario": "classes",
+      "fold": "xalan",
+      "model": "RF",
+      "seed": 4243663886,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.6383791599655524,
+      "projected_seconds": 491.5137479896657
+    },
+    {
+      "scenario": "classes",
+      "fold": "xerces",
+      "model": "RF",
+      "seed": 816404868,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.6387112340307795,
+      "projected_seconds": 491.61337020923384
+    },
+    {
+      "scenario": "classes",
+      "fold": "xerces",
+      "model": "RF",
+      "seed": 2584100470,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.6430862229899503,
+      "projected_seconds": 492.9258668969851
+    },
+    {
+      "scenario": "classes",
+      "fold": "xerces",
+      "model": "RF",
+      "seed": 3421842211,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "seconds_per_evaluation": 3.212090327986516,
+      "projected_seconds": 963.6270983959548
+    },
+    {
+      "scenario": "classes",
+      "fold": "xerces",
+      "model": "RF",
+      "seed": 3782077083,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.6037344859796576,
+      "projected_seconds": 481.1203457938973
+    },
+    {
+      "scenario": "classes",
+      "fold": "xerces",
+      "model": "RF",
+      "seed": 4243663886,
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "seconds_per_evaluation": 1.6284931389964186,
+      "projected_seconds": 488.54794169892557
+    },
+    {
+      "scenario": "commits",
+      "fold": "temporal",
+      "model": "LR",
+      "seed": 816404868,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.4145770220202394,
+      "projected_seconds": 124.37310660607181
+    },
+    {
+      "scenario": "commits",
+      "fold": "temporal",
+      "model": "LR",
+      "seed": 2584100470,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.4145770220202394,
+      "projected_seconds": 124.37310660607181
+    },
+    {
+      "scenario": "commits",
+      "fold": "temporal",
+      "model": "LR",
+      "seed": 3421842211,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.4145770220202394,
+      "projected_seconds": 124.37310660607181
+    },
+    {
+      "scenario": "commits",
+      "fold": "temporal",
+      "model": "LR",
+      "seed": 3782077083,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.4145770220202394,
+      "projected_seconds": 124.37310660607181
+    },
+    {
+      "scenario": "commits",
+      "fold": "temporal",
+      "model": "LR",
+      "seed": 4243663886,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.4145770220202394,
+      "projected_seconds": 124.37310660607181
+    },
+    {
+      "scenario": "commits",
+      "fold": "temporal",
+      "model": "SVM",
+      "seed": 816404868,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.6123950179899111,
+      "projected_seconds": 183.71850539697334
+    },
+    {
+      "scenario": "commits",
+      "fold": "temporal",
+      "model": "SVM",
+      "seed": 2584100470,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.6123950179899111,
+      "projected_seconds": 183.71850539697334
+    },
+    {
+      "scenario": "commits",
+      "fold": "temporal",
+      "model": "SVM",
+      "seed": 3421842211,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.6123950179899111,
+      "projected_seconds": 183.71850539697334
+    },
+    {
+      "scenario": "commits",
+      "fold": "temporal",
+      "model": "SVM",
+      "seed": 3782077083,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.6123950179899111,
+      "projected_seconds": 183.71850539697334
+    },
+    {
+      "scenario": "commits",
+      "fold": "temporal",
+      "model": "SVM",
+      "seed": 4243663886,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.6123950179899111,
+      "projected_seconds": 183.71850539697334
+    },
+    {
+      "scenario": "classes",
+      "fold": "ant",
+      "model": "LR",
+      "seed": 816404868,
+      "params": {
+        "C": 0.1
+      },
+      "seconds_per_evaluation": 0.08344339998438954,
+      "projected_seconds": 25.033019995316863
+    },
+    {
+      "scenario": "classes",
+      "fold": "ant",
+      "model": "LR",
+      "seed": 2584100470,
+      "params": {
+        "C": 0.1
+      },
+      "seconds_per_evaluation": 0.08344339998438954,
+      "projected_seconds": 25.033019995316863
+    },
+    {
+      "scenario": "classes",
+      "fold": "ant",
+      "model": "LR",
+      "seed": 3421842211,
+      "params": {
+        "C": 0.1
+      },
+      "seconds_per_evaluation": 0.08344339998438954,
+      "projected_seconds": 25.033019995316863
+    },
+    {
+      "scenario": "classes",
+      "fold": "ant",
+      "model": "LR",
+      "seed": 3782077083,
+      "params": {
+        "C": 0.1
+      },
+      "seconds_per_evaluation": 0.08344339998438954,
+      "projected_seconds": 25.033019995316863
+    },
+    {
+      "scenario": "classes",
+      "fold": "ant",
+      "model": "LR",
+      "seed": 4243663886,
+      "params": {
+        "C": 0.1
+      },
+      "seconds_per_evaluation": 0.08344339998438954,
+      "projected_seconds": 25.033019995316863
+    },
+    {
+      "scenario": "classes",
+      "fold": "ant",
+      "model": "SVM",
+      "seed": 816404868,
+      "params": {
+        "C": 0.1
+      },
+      "seconds_per_evaluation": 0.08784608700079843,
+      "projected_seconds": 26.35382610023953
+    },
+    {
+      "scenario": "classes",
+      "fold": "ant",
+      "model": "SVM",
+      "seed": 2584100470,
+      "params": {
+        "C": 0.1
+      },
+      "seconds_per_evaluation": 0.08784608700079843,
+      "projected_seconds": 26.35382610023953
+    },
+    {
+      "scenario": "classes",
+      "fold": "ant",
+      "model": "SVM",
+      "seed": 3421842211,
+      "params": {
+        "C": 0.1
+      },
+      "seconds_per_evaluation": 0.08784608700079843,
+      "projected_seconds": 26.35382610023953
+    },
+    {
+      "scenario": "classes",
+      "fold": "ant",
+      "model": "SVM",
+      "seed": 3782077083,
+      "params": {
+        "C": 0.1
+      },
+      "seconds_per_evaluation": 0.08784608700079843,
+      "projected_seconds": 26.35382610023953
+    },
+    {
+      "scenario": "classes",
+      "fold": "ant",
+      "model": "SVM",
+      "seed": 4243663886,
+      "params": {
+        "C": 0.1
+      },
+      "seconds_per_evaluation": 0.08784608700079843,
+      "projected_seconds": 26.35382610023953
+    },
+    {
+      "scenario": "classes",
+      "fold": "camel",
+      "model": "LR",
+      "seed": 816404868,
+      "params": {
+        "C": 1
+      },
+      "seconds_per_evaluation": 0.08805495401611552,
+      "projected_seconds": 26.416486204834655
+    },
+    {
+      "scenario": "classes",
+      "fold": "camel",
+      "model": "LR",
+      "seed": 2584100470,
+      "params": {
+        "C": 1
+      },
+      "seconds_per_evaluation": 0.08805495401611552,
+      "projected_seconds": 26.416486204834655
+    },
+    {
+      "scenario": "classes",
+      "fold": "camel",
+      "model": "LR",
+      "seed": 3421842211,
+      "params": {
+        "C": 1
+      },
+      "seconds_per_evaluation": 0.08805495401611552,
+      "projected_seconds": 26.416486204834655
+    },
+    {
+      "scenario": "classes",
+      "fold": "camel",
+      "model": "LR",
+      "seed": 3782077083,
+      "params": {
+        "C": 1
+      },
+      "seconds_per_evaluation": 0.08805495401611552,
+      "projected_seconds": 26.416486204834655
+    },
+    {
+      "scenario": "classes",
+      "fold": "camel",
+      "model": "LR",
+      "seed": 4243663886,
+      "params": {
+        "C": 1
+      },
+      "seconds_per_evaluation": 0.08805495401611552,
+      "projected_seconds": 26.416486204834655
+    },
+    {
+      "scenario": "classes",
+      "fold": "camel",
+      "model": "SVM",
+      "seed": 816404868,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.07588203001068905,
+      "projected_seconds": 22.764609003206715
+    },
+    {
+      "scenario": "classes",
+      "fold": "camel",
+      "model": "SVM",
+      "seed": 2584100470,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.07588203001068905,
+      "projected_seconds": 22.764609003206715
+    },
+    {
+      "scenario": "classes",
+      "fold": "camel",
+      "model": "SVM",
+      "seed": 3421842211,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.07588203001068905,
+      "projected_seconds": 22.764609003206715
+    },
+    {
+      "scenario": "classes",
+      "fold": "camel",
+      "model": "SVM",
+      "seed": 3782077083,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.07588203001068905,
+      "projected_seconds": 22.764609003206715
+    },
+    {
+      "scenario": "classes",
+      "fold": "camel",
+      "model": "SVM",
+      "seed": 4243663886,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.07588203001068905,
+      "projected_seconds": 22.764609003206715
+    },
+    {
+      "scenario": "classes",
+      "fold": "ivy",
+      "model": "LR",
+      "seed": 816404868,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.09496481897076592,
+      "projected_seconds": 28.489445691229776
+    },
+    {
+      "scenario": "classes",
+      "fold": "ivy",
+      "model": "LR",
+      "seed": 2584100470,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.09496481897076592,
+      "projected_seconds": 28.489445691229776
+    },
+    {
+      "scenario": "classes",
+      "fold": "ivy",
+      "model": "LR",
+      "seed": 3421842211,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.09496481897076592,
+      "projected_seconds": 28.489445691229776
+    },
+    {
+      "scenario": "classes",
+      "fold": "ivy",
+      "model": "LR",
+      "seed": 3782077083,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.09496481897076592,
+      "projected_seconds": 28.489445691229776
+    },
+    {
+      "scenario": "classes",
+      "fold": "ivy",
+      "model": "LR",
+      "seed": 4243663886,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.09496481897076592,
+      "projected_seconds": 28.489445691229776
+    },
+    {
+      "scenario": "classes",
+      "fold": "ivy",
+      "model": "SVM",
+      "seed": 816404868,
+      "params": {
+        "C": 100
+      },
+      "seconds_per_evaluation": 0.09462098404765129,
+      "projected_seconds": 28.386295214295387
+    },
+    {
+      "scenario": "classes",
+      "fold": "ivy",
+      "model": "SVM",
+      "seed": 2584100470,
+      "params": {
+        "C": 100
+      },
+      "seconds_per_evaluation": 0.09462098404765129,
+      "projected_seconds": 28.386295214295387
+    },
+    {
+      "scenario": "classes",
+      "fold": "ivy",
+      "model": "SVM",
+      "seed": 3421842211,
+      "params": {
+        "C": 100
+      },
+      "seconds_per_evaluation": 0.09462098404765129,
+      "projected_seconds": 28.386295214295387
+    },
+    {
+      "scenario": "classes",
+      "fold": "ivy",
+      "model": "SVM",
+      "seed": 3782077083,
+      "params": {
+        "C": 100
+      },
+      "seconds_per_evaluation": 0.09462098404765129,
+      "projected_seconds": 28.386295214295387
+    },
+    {
+      "scenario": "classes",
+      "fold": "ivy",
+      "model": "SVM",
+      "seed": 4243663886,
+      "params": {
+        "C": 100
+      },
+      "seconds_per_evaluation": 0.09462098404765129,
+      "projected_seconds": 28.386295214295387
+    },
+    {
+      "scenario": "classes",
+      "fold": "jedit",
+      "model": "LR",
+      "seed": 816404868,
+      "params": {
+        "C": 0.1
+      },
+      "seconds_per_evaluation": 0.07606643298640847,
+      "projected_seconds": 22.81992989592254
+    },
+    {
+      "scenario": "classes",
+      "fold": "jedit",
+      "model": "LR",
+      "seed": 2584100470,
+      "params": {
+        "C": 0.1
+      },
+      "seconds_per_evaluation": 0.07606643298640847,
+      "projected_seconds": 22.81992989592254
+    },
+    {
+      "scenario": "classes",
+      "fold": "jedit",
+      "model": "LR",
+      "seed": 3421842211,
+      "params": {
+        "C": 0.1
+      },
+      "seconds_per_evaluation": 0.07606643298640847,
+      "projected_seconds": 22.81992989592254
+    },
+    {
+      "scenario": "classes",
+      "fold": "jedit",
+      "model": "LR",
+      "seed": 3782077083,
+      "params": {
+        "C": 0.1
+      },
+      "seconds_per_evaluation": 0.07606643298640847,
+      "projected_seconds": 22.81992989592254
+    },
+    {
+      "scenario": "classes",
+      "fold": "jedit",
+      "model": "LR",
+      "seed": 4243663886,
+      "params": {
+        "C": 0.1
+      },
+      "seconds_per_evaluation": 0.07606643298640847,
+      "projected_seconds": 22.81992989592254
+    },
+    {
+      "scenario": "classes",
+      "fold": "jedit",
+      "model": "SVM",
+      "seed": 816404868,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.1011107680387795,
+      "projected_seconds": 30.33323041163385
+    },
+    {
+      "scenario": "classes",
+      "fold": "jedit",
+      "model": "SVM",
+      "seed": 2584100470,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.1011107680387795,
+      "projected_seconds": 30.33323041163385
+    },
+    {
+      "scenario": "classes",
+      "fold": "jedit",
+      "model": "SVM",
+      "seed": 3421842211,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.1011107680387795,
+      "projected_seconds": 30.33323041163385
+    },
+    {
+      "scenario": "classes",
+      "fold": "jedit",
+      "model": "SVM",
+      "seed": 3782077083,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.1011107680387795,
+      "projected_seconds": 30.33323041163385
+    },
+    {
+      "scenario": "classes",
+      "fold": "jedit",
+      "model": "SVM",
+      "seed": 4243663886,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.1011107680387795,
+      "projected_seconds": 30.33323041163385
+    },
+    {
+      "scenario": "classes",
+      "fold": "log4j",
+      "model": "LR",
+      "seed": 816404868,
+      "params": {
+        "C": 100
+      },
+      "seconds_per_evaluation": 0.09892972296802327,
+      "projected_seconds": 29.67891689040698
+    },
+    {
+      "scenario": "classes",
+      "fold": "log4j",
+      "model": "LR",
+      "seed": 2584100470,
+      "params": {
+        "C": 100
+      },
+      "seconds_per_evaluation": 0.09892972296802327,
+      "projected_seconds": 29.67891689040698
+    },
+    {
+      "scenario": "classes",
+      "fold": "log4j",
+      "model": "LR",
+      "seed": 3421842211,
+      "params": {
+        "C": 100
+      },
+      "seconds_per_evaluation": 0.09892972296802327,
+      "projected_seconds": 29.67891689040698
+    },
+    {
+      "scenario": "classes",
+      "fold": "log4j",
+      "model": "LR",
+      "seed": 3782077083,
+      "params": {
+        "C": 100
+      },
+      "seconds_per_evaluation": 0.09892972296802327,
+      "projected_seconds": 29.67891689040698
+    },
+    {
+      "scenario": "classes",
+      "fold": "log4j",
+      "model": "LR",
+      "seed": 4243663886,
+      "params": {
+        "C": 100
+      },
+      "seconds_per_evaluation": 0.09892972296802327,
+      "projected_seconds": 29.67891689040698
+    },
+    {
+      "scenario": "classes",
+      "fold": "log4j",
+      "model": "SVM",
+      "seed": 816404868,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.09642942604841664,
+      "projected_seconds": 28.928827814524993
+    },
+    {
+      "scenario": "classes",
+      "fold": "log4j",
+      "model": "SVM",
+      "seed": 2584100470,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.09642942604841664,
+      "projected_seconds": 28.928827814524993
+    },
+    {
+      "scenario": "classes",
+      "fold": "log4j",
+      "model": "SVM",
+      "seed": 3421842211,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.09642942604841664,
+      "projected_seconds": 28.928827814524993
+    },
+    {
+      "scenario": "classes",
+      "fold": "log4j",
+      "model": "SVM",
+      "seed": 3782077083,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.09642942604841664,
+      "projected_seconds": 28.928827814524993
+    },
+    {
+      "scenario": "classes",
+      "fold": "log4j",
+      "model": "SVM",
+      "seed": 4243663886,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.09642942604841664,
+      "projected_seconds": 28.928827814524993
+    },
+    {
+      "scenario": "classes",
+      "fold": "lucene",
+      "model": "LR",
+      "seed": 816404868,
+      "params": {
+        "C": 100
+      },
+      "seconds_per_evaluation": 0.09513233695179224,
+      "projected_seconds": 28.539701085537672
+    },
+    {
+      "scenario": "classes",
+      "fold": "lucene",
+      "model": "LR",
+      "seed": 2584100470,
+      "params": {
+        "C": 100
+      },
+      "seconds_per_evaluation": 0.09513233695179224,
+      "projected_seconds": 28.539701085537672
+    },
+    {
+      "scenario": "classes",
+      "fold": "lucene",
+      "model": "LR",
+      "seed": 3421842211,
+      "params": {
+        "C": 100
+      },
+      "seconds_per_evaluation": 0.09513233695179224,
+      "projected_seconds": 28.539701085537672
+    },
+    {
+      "scenario": "classes",
+      "fold": "lucene",
+      "model": "LR",
+      "seed": 3782077083,
+      "params": {
+        "C": 100
+      },
+      "seconds_per_evaluation": 0.09513233695179224,
+      "projected_seconds": 28.539701085537672
+    },
+    {
+      "scenario": "classes",
+      "fold": "lucene",
+      "model": "LR",
+      "seed": 4243663886,
+      "params": {
+        "C": 100
+      },
+      "seconds_per_evaluation": 0.09513233695179224,
+      "projected_seconds": 28.539701085537672
+    },
+    {
+      "scenario": "classes",
+      "fold": "lucene",
+      "model": "SVM",
+      "seed": 816404868,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.1071318460162729,
+      "projected_seconds": 32.13955380488187
+    },
+    {
+      "scenario": "classes",
+      "fold": "lucene",
+      "model": "SVM",
+      "seed": 2584100470,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.1071318460162729,
+      "projected_seconds": 32.13955380488187
+    },
+    {
+      "scenario": "classes",
+      "fold": "lucene",
+      "model": "SVM",
+      "seed": 3421842211,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.1071318460162729,
+      "projected_seconds": 32.13955380488187
+    },
+    {
+      "scenario": "classes",
+      "fold": "lucene",
+      "model": "SVM",
+      "seed": 3782077083,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.1071318460162729,
+      "projected_seconds": 32.13955380488187
+    },
+    {
+      "scenario": "classes",
+      "fold": "lucene",
+      "model": "SVM",
+      "seed": 4243663886,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.1071318460162729,
+      "projected_seconds": 32.13955380488187
+    },
+    {
+      "scenario": "classes",
+      "fold": "synapse",
+      "model": "LR",
+      "seed": 816404868,
+      "params": {
+        "C": 1
+      },
+      "seconds_per_evaluation": 0.09981425997102633,
+      "projected_seconds": 29.9442779913079
+    },
+    {
+      "scenario": "classes",
+      "fold": "synapse",
+      "model": "LR",
+      "seed": 2584100470,
+      "params": {
+        "C": 1
+      },
+      "seconds_per_evaluation": 0.09981425997102633,
+      "projected_seconds": 29.9442779913079
+    },
+    {
+      "scenario": "classes",
+      "fold": "synapse",
+      "model": "LR",
+      "seed": 3421842211,
+      "params": {
+        "C": 1
+      },
+      "seconds_per_evaluation": 0.09981425997102633,
+      "projected_seconds": 29.9442779913079
+    },
+    {
+      "scenario": "classes",
+      "fold": "synapse",
+      "model": "LR",
+      "seed": 3782077083,
+      "params": {
+        "C": 1
+      },
+      "seconds_per_evaluation": 0.09981425997102633,
+      "projected_seconds": 29.9442779913079
+    },
+    {
+      "scenario": "classes",
+      "fold": "synapse",
+      "model": "LR",
+      "seed": 4243663886,
+      "params": {
+        "C": 1
+      },
+      "seconds_per_evaluation": 0.09981425997102633,
+      "projected_seconds": 29.9442779913079
+    },
+    {
+      "scenario": "classes",
+      "fold": "synapse",
+      "model": "SVM",
+      "seed": 816404868,
+      "params": {
+        "C": 100
+      },
+      "seconds_per_evaluation": 0.10854652198031545,
+      "projected_seconds": 32.563956594094634
+    },
+    {
+      "scenario": "classes",
+      "fold": "synapse",
+      "model": "SVM",
+      "seed": 2584100470,
+      "params": {
+        "C": 100
+      },
+      "seconds_per_evaluation": 0.10854652198031545,
+      "projected_seconds": 32.563956594094634
+    },
+    {
+      "scenario": "classes",
+      "fold": "synapse",
+      "model": "SVM",
+      "seed": 3421842211,
+      "params": {
+        "C": 100
+      },
+      "seconds_per_evaluation": 0.10854652198031545,
+      "projected_seconds": 32.563956594094634
+    },
+    {
+      "scenario": "classes",
+      "fold": "synapse",
+      "model": "SVM",
+      "seed": 3782077083,
+      "params": {
+        "C": 100
+      },
+      "seconds_per_evaluation": 0.10854652198031545,
+      "projected_seconds": 32.563956594094634
+    },
+    {
+      "scenario": "classes",
+      "fold": "synapse",
+      "model": "SVM",
+      "seed": 4243663886,
+      "params": {
+        "C": 100
+      },
+      "seconds_per_evaluation": 0.10854652198031545,
+      "projected_seconds": 32.563956594094634
+    },
+    {
+      "scenario": "classes",
+      "fold": "velocity",
+      "model": "LR",
+      "seed": 816404868,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.08914372901199386,
+      "projected_seconds": 26.743118703598157
+    },
+    {
+      "scenario": "classes",
+      "fold": "velocity",
+      "model": "LR",
+      "seed": 2584100470,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.08914372901199386,
+      "projected_seconds": 26.743118703598157
+    },
+    {
+      "scenario": "classes",
+      "fold": "velocity",
+      "model": "LR",
+      "seed": 3421842211,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.08914372901199386,
+      "projected_seconds": 26.743118703598157
+    },
+    {
+      "scenario": "classes",
+      "fold": "velocity",
+      "model": "LR",
+      "seed": 3782077083,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.08914372901199386,
+      "projected_seconds": 26.743118703598157
+    },
+    {
+      "scenario": "classes",
+      "fold": "velocity",
+      "model": "LR",
+      "seed": 4243663886,
+      "params": {
+        "C": 10
+      },
+      "seconds_per_evaluation": 0.08914372901199386,
+      "projected_seconds": 26.743118703598157
+    },
+    {
+      "scenario": "classes",
+      "fold": "velocity",
+      "model": "SVM",
+      "seed": 816404868,
+      "params": {
+        "C": 1
+      },
+      "seconds_per_evaluation": 0.11186606803676113,
+      "projected_seconds": 33.55982041102834
+    },
+    {
+      "scenario": "classes",
+      "fold": "velocity",
+      "model": "SVM",
+      "seed": 2584100470,
+      "params": {
+        "C": 1
+      },
+      "seconds_per_evaluation": 0.11186606803676113,
+      "projected_seconds": 33.55982041102834
+    },
+    {
+      "scenario": "classes",
+      "fold": "velocity",
+      "model": "SVM",
+      "seed": 3421842211,
+      "params": {
+        "C": 1
+      },
+      "seconds_per_evaluation": 0.11186606803676113,
+      "projected_seconds": 33.55982041102834
+    },
+    {
+      "scenario": "classes",
+      "fold": "velocity",
+      "model": "SVM",
+      "seed": 3782077083,
+      "params": {
+        "C": 1
+      },
+      "seconds_per_evaluation": 0.11186606803676113,
+      "projected_seconds": 33.55982041102834
+    },
+    {
+      "scenario": "classes",
+      "fold": "velocity",
+      "model": "SVM",
+      "seed": 4243663886,
+      "params": {
+        "C": 1
+      },
+      "seconds_per_evaluation": 0.11186606803676113,
+      "projected_seconds": 33.55982041102834
+    },
+    {
+      "scenario": "classes",
+      "fold": "xalan",
+      "model": "LR",
+      "seed": 816404868,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.07121243298752233,
+      "projected_seconds": 21.3637298962567
+    },
+    {
+      "scenario": "classes",
+      "fold": "xalan",
+      "model": "LR",
+      "seed": 2584100470,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.07121243298752233,
+      "projected_seconds": 21.3637298962567
+    },
+    {
+      "scenario": "classes",
+      "fold": "xalan",
+      "model": "LR",
+      "seed": 3421842211,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.07121243298752233,
+      "projected_seconds": 21.3637298962567
+    },
+    {
+      "scenario": "classes",
+      "fold": "xalan",
+      "model": "LR",
+      "seed": 3782077083,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.07121243298752233,
+      "projected_seconds": 21.3637298962567
+    },
+    {
+      "scenario": "classes",
+      "fold": "xalan",
+      "model": "LR",
+      "seed": 4243663886,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.07121243298752233,
+      "projected_seconds": 21.3637298962567
+    },
+    {
+      "scenario": "classes",
+      "fold": "xalan",
+      "model": "SVM",
+      "seed": 816404868,
+      "params": {
+        "C": 1
+      },
+      "seconds_per_evaluation": 0.0887979679973796,
+      "projected_seconds": 26.63939039921388
+    },
+    {
+      "scenario": "classes",
+      "fold": "xalan",
+      "model": "SVM",
+      "seed": 2584100470,
+      "params": {
+        "C": 1
+      },
+      "seconds_per_evaluation": 0.0887979679973796,
+      "projected_seconds": 26.63939039921388
+    },
+    {
+      "scenario": "classes",
+      "fold": "xalan",
+      "model": "SVM",
+      "seed": 3421842211,
+      "params": {
+        "C": 1
+      },
+      "seconds_per_evaluation": 0.0887979679973796,
+      "projected_seconds": 26.63939039921388
+    },
+    {
+      "scenario": "classes",
+      "fold": "xalan",
+      "model": "SVM",
+      "seed": 3782077083,
+      "params": {
+        "C": 1
+      },
+      "seconds_per_evaluation": 0.0887979679973796,
+      "projected_seconds": 26.63939039921388
+    },
+    {
+      "scenario": "classes",
+      "fold": "xalan",
+      "model": "SVM",
+      "seed": 4243663886,
+      "params": {
+        "C": 1
+      },
+      "seconds_per_evaluation": 0.0887979679973796,
+      "projected_seconds": 26.63939039921388
+    },
+    {
+      "scenario": "classes",
+      "fold": "xerces",
+      "model": "LR",
+      "seed": 816404868,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.07861470297211781,
+      "projected_seconds": 23.584410891635343
+    },
+    {
+      "scenario": "classes",
+      "fold": "xerces",
+      "model": "LR",
+      "seed": 2584100470,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.07861470297211781,
+      "projected_seconds": 23.584410891635343
+    },
+    {
+      "scenario": "classes",
+      "fold": "xerces",
+      "model": "LR",
+      "seed": 3421842211,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.07861470297211781,
+      "projected_seconds": 23.584410891635343
+    },
+    {
+      "scenario": "classes",
+      "fold": "xerces",
+      "model": "LR",
+      "seed": 3782077083,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.07861470297211781,
+      "projected_seconds": 23.584410891635343
+    },
+    {
+      "scenario": "classes",
+      "fold": "xerces",
+      "model": "LR",
+      "seed": 4243663886,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.07861470297211781,
+      "projected_seconds": 23.584410891635343
+    },
+    {
+      "scenario": "classes",
+      "fold": "xerces",
+      "model": "SVM",
+      "seed": 816404868,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.07470020500477403,
+      "projected_seconds": 22.41006150143221
+    },
+    {
+      "scenario": "classes",
+      "fold": "xerces",
+      "model": "SVM",
+      "seed": 2584100470,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.07470020500477403,
+      "projected_seconds": 22.41006150143221
+    },
+    {
+      "scenario": "classes",
+      "fold": "xerces",
+      "model": "SVM",
+      "seed": 3421842211,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.07470020500477403,
+      "projected_seconds": 22.41006150143221
+    },
+    {
+      "scenario": "classes",
+      "fold": "xerces",
+      "model": "SVM",
+      "seed": 3782077083,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.07470020500477403,
+      "projected_seconds": 22.41006150143221
+    },
+    {
+      "scenario": "classes",
+      "fold": "xerces",
+      "model": "SVM",
+      "seed": 4243663886,
+      "params": {
+        "C": 0.01
+      },
+      "seconds_per_evaluation": 0.07470020500477403,
+      "projected_seconds": 22.41006150143221
+    }
+  ]
+}

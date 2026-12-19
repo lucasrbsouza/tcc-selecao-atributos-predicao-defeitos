@@ -1,0 +1,1 @@
+{"scenario": "classes", "fold": "xalan", "model": "SVM", "seed": null, "random_state": 816404868, "order": 5, "params": {"C": 100}, "mcc_folds": [0.0965615258400721, 0.21801282409905978, -0.00644631102659159], "mcc": 0.1027093463041801, "seconds": 0.09536043897969648, "n_warnings": 0, "warnings": []}

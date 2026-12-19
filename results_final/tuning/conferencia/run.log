@@ -1,0 +1,9 @@
+### 2026-12-19T12:48:34-03:00 início: TCC_SEMENTES=final python run_tuning.py conferencia --principal results_final --out results_final/tuning/conferencia --workers 2 (dentro de systemd-inhibit --what=sleep:idle)
+3 tarefas; 0 já concluídas; 3 a executar
+[1/3] classes__ant__LR__816404868.json done 15s (decorrido 0.3 min)
+[2/3] commits__temporal__SVM__816404868.json done 56s (decorrido 1.2 min)
+[3/3] classes__ant__RF__816404868.json done 413s (decorrido 6.9 min)
+classes__ant__LR__816404868: igual (exceto tempos e params); maior diferença nos escores: 0
+classes__ant__RF__816404868: igual (exceto tempos e params); maior diferença nos escores: 0
+commits__temporal__SVM__816404868: igual (exceto tempos e params); maior diferença nos escores: 0
+3 tarefas comparadas; 0 reprovadas; maior diferença nos escores: 0

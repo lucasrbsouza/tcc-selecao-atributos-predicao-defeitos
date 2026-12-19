@@ -1,0 +1,1 @@
+{"scenario": "classes", "fold": "jedit", "model": "SVM", "seed": null, "random_state": 816404868, "order": 5, "params": {"C": 100}, "mcc_folds": [0.13203075312574883, 0.27129891121756855, 0.24065833431438263], "mcc": 0.21466266621923336, "seconds": 0.10066455497872084, "n_warnings": 0, "warnings": []}

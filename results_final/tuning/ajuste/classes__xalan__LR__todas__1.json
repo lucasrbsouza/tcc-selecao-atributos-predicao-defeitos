@@ -1,0 +1,1 @@
+{"scenario": "classes", "fold": "xalan", "model": "LR", "seed": null, "random_state": 816404868, "order": 1, "params": {"C": 0.01}, "mcc_folds": [0.09708642513218457, 0.22938463021267977, 0.011767255364512523], "mcc": 0.11274610356979227, "seconds": 0.07121243298752233, "n_warnings": 0, "warnings": []}

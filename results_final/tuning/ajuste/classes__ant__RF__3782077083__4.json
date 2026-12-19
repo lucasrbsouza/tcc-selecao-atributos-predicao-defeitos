@@ -1,0 +1,1 @@
+{"scenario": "classes", "fold": "ant", "model": "RF", "seed": 3782077083, "random_state": 3782077083, "order": 4, "params": {"min_samples_leaf": 1, "max_features": 0.5}, "mcc_folds": [0.036891446270821665, 0.05890598817229726, 0.04490217147696056], "mcc": 0.04689986864002649, "seconds": 3.6079834459815174, "n_warnings": 0, "warnings": []}

@@ -1,0 +1,1 @@
+{"scenario": "classes", "fold": "synapse", "model": "SVM", "seed": null, "random_state": 816404868, "order": 4, "params": {"C": 10}, "mcc_folds": [0.1347324123443638, 0.09196848924415134, 0.26467229908772005], "mcc": 0.1637910668920784, "seconds": 0.09992548997979611, "n_warnings": 0, "warnings": []}

@@ -1,0 +1,1 @@
+{"scenario": "classes", "fold": "ivy", "model": "RF", "seed": 3421842211, "random_state": 3421842211, "order": 4, "params": {"min_samples_leaf": 1, "max_features": 0.5}, "mcc_folds": [0.11512213365859134, -0.04331386188323611, 0.15250215122063798], "mcc": 0.0747701409986644, "seconds": 4.080620743043255, "n_warnings": 0, "warnings": []}

@@ -1,0 +1,1 @@
+{"scenario": "classes", "fold": "synapse", "model": "RF", "seed": 3782077083, "random_state": 3782077083, "order": 3, "params": {"min_samples_leaf": 1, "max_features": "sqrt"}, "mcc_folds": [0.10208844480030091, -0.016717744725221608, 0.11702444937730605], "mcc": 0.06746504981746178, "seconds": 2.163513661012985, "n_warnings": 0, "warnings": []}

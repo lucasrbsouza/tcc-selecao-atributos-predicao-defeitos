@@ -1,0 +1,17 @@
+scenario,model,order,params,times_chosen,groups,share,default
+classes,LR,1,"{""C"": 0.01}",2,10,0.2,False
+classes,LR,2,"{""C"": 0.1}",2,10,0.2,False
+classes,LR,3,"{""C"": 1}",2,10,0.2,True
+classes,LR,4,"{""C"": 10}",2,10,0.2,False
+classes,LR,5,"{""C"": 100}",2,10,0.2,False
+classes,RF,1,"{""min_samples_leaf"": 5, ""max_features"": ""sqrt""}",27,50,0.54,False
+classes,RF,2,"{""min_samples_leaf"": 5, ""max_features"": 0.5}",23,50,0.46,False
+classes,SVM,1,"{""C"": 0.01}",3,10,0.3,False
+classes,SVM,2,"{""C"": 0.1}",1,10,0.1,False
+classes,SVM,3,"{""C"": 1}",2,10,0.2,True
+classes,SVM,4,"{""C"": 10}",2,10,0.2,False
+classes,SVM,5,"{""C"": 100}",2,10,0.2,False
+commits,LR,4,"{""C"": 10}",1,1,1.0,False
+commits,RF,1,"{""min_samples_leaf"": 5, ""max_features"": ""sqrt""}",4,5,0.8,False
+commits,RF,2,"{""min_samples_leaf"": 5, ""max_features"": 0.5}",1,5,0.2,False
+commits,SVM,1,"{""C"": 0.01}",1,1,1.0,False

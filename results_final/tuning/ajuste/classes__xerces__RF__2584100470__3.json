@@ -1,0 +1,1 @@
+{"scenario": "classes", "fold": "xerces", "model": "RF", "seed": 2584100470, "random_state": 2584100470, "order": 3, "params": {"min_samples_leaf": 1, "max_features": "sqrt"}, "mcc_folds": [-0.0053990877832019325, 0.029791310601180232, 0.12468744103791123], "mcc": 0.04969322128529651, "seconds": 2.0450984459603205, "n_warnings": 0, "warnings": []}

@@ -1,0 +1,21 @@
+task,params,origem,linhas,data
+classes__camel__LR__816404868,"{""C"": 1}",results_final/eval_cache/classes__camel__LR__816404868.jsonl,282,2026-12-19T13:10:32
+classes__camel__LR__2584100470,"{""C"": 1}",results_final/eval_cache/classes__camel__LR__2584100470.jsonl,264,2026-12-19T13:10:32
+classes__camel__LR__3421842211,"{""C"": 1}",results_final/eval_cache/classes__camel__LR__3421842211.jsonl,282,2026-12-19T13:10:32
+classes__camel__LR__3782077083,"{""C"": 1}",results_final/eval_cache/classes__camel__LR__3782077083.jsonl,282,2026-12-19T13:10:32
+classes__camel__LR__4243663886,"{""C"": 1}",results_final/eval_cache/classes__camel__LR__4243663886.jsonl,280,2026-12-19T13:10:32
+classes__synapse__LR__816404868,"{""C"": 1}",results_final/eval_cache/classes__synapse__LR__816404868.jsonl,277,2026-12-19T13:10:32
+classes__synapse__LR__2584100470,"{""C"": 1}",results_final/eval_cache/classes__synapse__LR__2584100470.jsonl,282,2026-12-19T13:10:32
+classes__synapse__LR__3421842211,"{""C"": 1}",results_final/eval_cache/classes__synapse__LR__3421842211.jsonl,280,2026-12-19T13:10:32
+classes__synapse__LR__3782077083,"{""C"": 1}",results_final/eval_cache/classes__synapse__LR__3782077083.jsonl,282,2026-12-19T13:10:32
+classes__synapse__LR__4243663886,"{""C"": 1}",results_final/eval_cache/classes__synapse__LR__4243663886.jsonl,282,2026-12-19T13:10:32
+classes__velocity__SVM__816404868,"{""C"": 1}",results_final/eval_cache/classes__velocity__SVM__816404868.jsonl,280,2026-12-19T13:10:32
+classes__velocity__SVM__2584100470,"{""C"": 1}",results_final/eval_cache/classes__velocity__SVM__2584100470.jsonl,282,2026-12-19T13:10:32
+classes__velocity__SVM__3421842211,"{""C"": 1}",results_final/eval_cache/classes__velocity__SVM__3421842211.jsonl,264,2026-12-19T13:10:32
+classes__velocity__SVM__3782077083,"{""C"": 1}",results_final/eval_cache/classes__velocity__SVM__3782077083.jsonl,282,2026-12-19T13:10:32
+classes__velocity__SVM__4243663886,"{""C"": 1}",results_final/eval_cache/classes__velocity__SVM__4243663886.jsonl,282,2026-12-19T13:10:32
+classes__xalan__SVM__816404868,"{""C"": 1}",results_final/eval_cache/classes__xalan__SVM__816404868.jsonl,282,2026-12-19T13:10:32
+classes__xalan__SVM__2584100470,"{""C"": 1}",results_final/eval_cache/classes__xalan__SVM__2584100470.jsonl,282,2026-12-19T13:10:32
+classes__xalan__SVM__3421842211,"{""C"": 1}",results_final/eval_cache/classes__xalan__SVM__3421842211.jsonl,264,2026-12-19T13:10:32
+classes__xalan__SVM__3782077083,"{""C"": 1}",results_final/eval_cache/classes__xalan__SVM__3782077083.jsonl,282,2026-12-19T13:10:32
+classes__xalan__SVM__4243663886,"{""C"": 1}",results_final/eval_cache/classes__xalan__SVM__4243663886.jsonl,282,2026-12-19T13:10:32

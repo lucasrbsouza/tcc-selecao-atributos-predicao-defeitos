@@ -1,0 +1,1 @@
+{"scenario": "commits", "fold": "temporal", "model": "SVM", "seed": null, "random_state": 816404868, "order": 2, "params": {"C": 0.1}, "mcc_folds": [0.28832288270672246, 0.3737378588250321, 0.375440051862183], "mcc": 0.3458335977979792, "seconds": 0.5469554099836387, "n_warnings": 0, "warnings": []}

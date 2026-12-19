@@ -1,0 +1,1 @@
+{"scenario": "commits", "fold": "temporal", "model": "RF", "seed": 4243663886, "random_state": 4243663886, "order": 3, "params": {"min_samples_leaf": 1, "max_features": "sqrt"}, "mcc_folds": [0.38574428349755624, 0.4377168036062666, 0.423776306124], "mcc": 0.4157457977426076, "seconds": 43.236477444006596, "n_warnings": 0, "warnings": []}

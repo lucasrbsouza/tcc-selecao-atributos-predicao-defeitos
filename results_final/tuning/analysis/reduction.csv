@@ -1,0 +1,7 @@
+scenario,model,n_available,selected_mean,selected_median,selected_min,selected_max,reduction_mean,reduction_median
+classes,LR,20,10.62,10.0,5,15,0.469,0.5
+classes,RF,20,9.24,9.0,5,15,0.538,0.55
+classes,SVM,20,11.18,11.0,6,15,0.441,0.45
+commits,LR,12,8.0,8.0,8,8,0.3333,0.3333
+commits,RF,12,8.4,8.0,8,10,0.3,0.3333
+commits,SVM,12,7.0,7.0,7,7,0.4167,0.4167

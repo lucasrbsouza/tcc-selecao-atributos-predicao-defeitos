@@ -1,0 +1,1 @@
+{"scenario": "classes", "fold": "jedit", "model": "RF", "seed": 816404868, "random_state": 816404868, "order": 3, "params": {"min_samples_leaf": 1, "max_features": "sqrt"}, "mcc_folds": [0.1075560242845792, 0.11584265546487095, 0.13304907700214855], "mcc": 0.11881591891719956, "seconds": 2.0326644880115055, "n_warnings": 0, "warnings": []}

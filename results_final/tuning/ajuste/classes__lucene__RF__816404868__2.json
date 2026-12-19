@@ -1,0 +1,1 @@
+{"scenario": "classes", "fold": "lucene", "model": "RF", "seed": 816404868, "random_state": 816404868, "order": 2, "params": {"min_samples_leaf": 5, "max_features": 0.5}, "mcc_folds": [0.05380907710763669, -0.008410344707645793, 0.168714689120589], "mcc": 0.07137114050685997, "seconds": 3.3579486350063235, "n_warnings": 0, "warnings": []}

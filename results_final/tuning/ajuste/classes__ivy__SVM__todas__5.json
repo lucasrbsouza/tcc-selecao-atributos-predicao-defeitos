@@ -1,0 +1,1 @@
+{"scenario": "classes", "fold": "ivy", "model": "SVM", "seed": null, "random_state": 816404868, "order": 5, "params": {"C": 100}, "mcc_folds": [0.0926030706514969, 0.08373686729079137, 0.24585930819152016], "mcc": 0.1407330820446028, "seconds": 0.09462098404765129, "n_warnings": 0, "warnings": []}

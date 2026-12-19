@@ -1,0 +1,81 @@
+{
+  "etapa": "busca",
+  "python": "3.13.13",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.7.2",
+  "scipy": "1.16.3",
+  "os": "Linux-7.3.6-200.fc44.x86_64-x86_64-with-glibc2.43",
+  "cpu": "Intel(R) Core(TM) i3-1005G1 CPU @ 1.20GHz",
+  "logical_cpus": 4,
+  "workers": 2,
+  "thread_limit": 1,
+  "budget_per_trajectory": 100,
+  "seeds": [
+    816404868,
+    4243663886,
+    3421842211,
+    3782077083,
+    2584100470
+  ],
+  "models": [
+    "LR",
+    "RF",
+    "SVM"
+  ],
+  "grade": {
+    "LR": [
+      {
+        "C": 0.01
+      },
+      {
+        "C": 0.1
+      },
+      {
+        "C": 1
+      },
+      {
+        "C": 10
+      },
+      {
+        "C": 100
+      }
+    ],
+    "SVM": [
+      {
+        "C": 0.01
+      },
+      {
+        "C": 0.1
+      },
+      {
+        "C": 1
+      },
+      {
+        "C": 10
+      },
+      {
+        "C": 100
+      }
+    ],
+    "RF": [
+      {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      {
+        "min_samples_leaf": 1,
+        "max_features": "sqrt"
+      },
+      {
+        "min_samples_leaf": 1,
+        "max_features": 0.5
+      }
+    ]
+  },
+  "principal": "results_final"
+}

@@ -1,0 +1,4 @@
+classes__ant__LR__816404868: igual (exceto tempos e params); maior diferença nos escores: 0
+classes__ant__RF__816404868: igual (exceto tempos e params); maior diferença nos escores: 0
+commits__temporal__SVM__816404868: igual (exceto tempos e params); maior diferença nos escores: 0
+3 tarefas comparadas; 0 reprovadas; maior diferença nos escores: 0

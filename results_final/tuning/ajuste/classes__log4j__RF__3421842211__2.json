@@ -1,0 +1,1 @@
+{"scenario": "classes", "fold": "log4j", "model": "RF", "seed": 3421842211, "random_state": 3421842211, "order": 2, "params": {"min_samples_leaf": 5, "max_features": 0.5}, "mcc_folds": [0.15562113946761788, 0.04094773600331184, 0.1871640265448007], "mcc": 0.1279109673385768, "seconds": 3.5749159220140427, "n_warnings": 0, "warnings": []}

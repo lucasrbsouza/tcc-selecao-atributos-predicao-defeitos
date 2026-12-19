@@ -1,0 +1,1 @@
+{"scenario": "classes", "fold": "ant", "model": "SVM", "seed": null, "random_state": 816404868, "order": 5, "params": {"C": 100}, "mcc_folds": [0.043954235876042476, 0.2487849765952356, 0.1266369570393319], "mcc": 0.13979205650353665, "seconds": 0.10492384602548555, "n_warnings": 0, "warnings": []}

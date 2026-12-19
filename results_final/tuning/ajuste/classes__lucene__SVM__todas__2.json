@@ -1,0 +1,1 @@
+{"scenario": "classes", "fold": "lucene", "model": "SVM", "seed": null, "random_state": 816404868, "order": 2, "params": {"C": 0.1}, "mcc_folds": [0.07195662125083488, 0.07929868834541089, 0.2831337286881432], "mcc": 0.14479634609479633, "seconds": 0.1258688290254213, "n_warnings": 0, "warnings": []}
