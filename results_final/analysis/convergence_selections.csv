@@ -1,0 +1,7 @@
+analysis,model,searches,size_mean,size_min,size_max,reduction_pct,from_random_start,validation_gain,test_gain,evaluations_mean,search_hours,max_steps
+convergida,LR,50,10.06,6,13,49.7,31,0.07422,-0.004817,456.68,0.36771,13
+convergida,RF,50,9.3,4,18,53.5,46,0.080325,-0.042727,291.6,7.080448,16
+convergida,SVM,50,9.4,4,15,53.0,35,0.077201,-0.000758,446.86,0.346343,13
+principal,LR,50,11.04,6,15,44.8,44,0.06414,-0.003995,280.62,0.234983,5
+principal,RF,50,9.26,3,18,53.7,48,0.074198,-0.039261,239.04,5.931116,5
+principal,SVM,50,11.34,6,15,43.3,37,0.066805,0.001887,279.24,0.224942,5
