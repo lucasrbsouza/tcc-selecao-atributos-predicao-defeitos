@@ -1,0 +1,13 @@
+scenario,model,comparison,median,n_positive,n_negative
+classes,LR,filter_minus_hc,0.013467872247636403,6,4
+classes,LR,l1_minus_hc,-0.006535802573592979,4,6
+classes,RF,filter_minus_hc,0.038363735944286166,7,3
+classes,RF,l1_minus_hc,0.05553644114614331,8,2
+classes,SVM,filter_minus_hc,-0.018748705866704886,5,5
+classes,SVM,l1_minus_hc,-0.012880281560278262,4,6
+commits,LR,filter_minus_hc,-0.017274334885230447,4,9
+commits,LR,l1_minus_hc,-0.017022484578918584,4,9
+commits,RF,filter_minus_hc,0.002543444297075148,8,5
+commits,RF,l1_minus_hc,0.0021602660894376943,8,5
+commits,SVM,filter_minus_hc,-0.003100896732771974,5,8
+commits,SVM,l1_minus_hc,-0.01917929009866179,6,7

@@ -1,0 +1,496 @@
+scenario,fold,model,seed,method,n_selected,n_available,selected,validation_gain,search_seconds,param
+classes,ant,LR,2584100470,hc,10,20,dit noc cbo rfc npm lcom3 loc dam cbm amc,0.08051245392525755,16.613259597797878,
+classes,ant,LR,2584100470,filter,17,20,wmc dit noc cbo rfc ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.023622328265421433,6.195620756945573,17.0
+classes,ant,LR,2584100470,l1,17,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa cam ic cbm amc avg_cc,0.0044726004109999495,1.3397028829203919,0.1
+classes,ant,LR,3421842211,hc,10,20,wmc dit rfc ca lcom3 loc dam moa cam amc,0.08101468824753824,15.664513859897852,
+classes,ant,LR,3421842211,filter,17,20,wmc dit noc cbo rfc ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.023622328265421433,5.357261796132661,17.0
+classes,ant,LR,3421842211,l1,17,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa cam ic cbm amc avg_cc,0.0044726004109999495,1.5696441540494561,0.1
+classes,ant,LR,3782077083,hc,15,20,wmc dit cbo rfc lcom npm lcom3 loc dam moa mfa cam cbm amc avg_cc,0.07213331157277572,16.183991668280214,
+classes,ant,LR,3782077083,filter,17,20,wmc dit noc cbo rfc ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.023622328265421433,4.992494408041239,17.0
+classes,ant,LR,3782077083,l1,17,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa cam ic cbm amc avg_cc,0.0044726004109999495,1.5365056429291144,0.1
+classes,ant,LR,4243663886,hc,14,20,wmc dit rfc lcom ca lcom3 loc dam moa mfa cam cbm amc avg_cc,0.07619858924489903,16.417696930118836,
+classes,ant,LR,4243663886,filter,17,20,wmc dit noc cbo rfc ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.023622328265421433,3.321502091072034,17.0
+classes,ant,LR,4243663886,l1,17,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa cam ic cbm amc avg_cc,0.0044726004109999495,0.6236336469883099,0.1
+classes,ant,LR,816404868,hc,14,20,wmc dit noc cbo rfc npm lcom3 loc dam moa ic cbm amc avg_cc,0.0785542618734213,18.27811782574281,
+classes,ant,LR,816404868,filter,17,20,wmc dit noc cbo rfc ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.023622328265421433,5.103595758031588,17.0
+classes,ant,LR,816404868,l1,17,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa cam ic cbm amc avg_cc,0.0044726004109999495,1.8938619359396398,0.1
+classes,ant,RF,2584100470,hc,11,20,noc cbo rfc lcom npm lcom3 dam cam ic cbm avg_cc,0.0800378318281239,370.2727732459898,
+classes,ant,RF,2584100470,filter,18,20,wmc dit noc cbo rfc ca ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.002516592517289723,31.969470951065887,18.0
+classes,ant,RF,2584100470,l1,12,20,dit noc lcom ca npm lcom3 loc dam moa cam cbm amc,0.0024413338915532518,8.928570601914544,0.03
+classes,ant,RF,3421842211,hc,8,20,dit noc rfc lcom3 dam cam cbm avg_cc,0.07825455989236557,377.7182428218657,
+classes,ant,RF,3421842211,filter,18,20,wmc dit noc cbo rfc ca ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.02134218885785831,32.151431935839355,18.0
+classes,ant,RF,3421842211,l1,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,8.838197297067381,1.0
+classes,ant,RF,3782077083,hc,9,20,noc cbo lcom3 dam moa cam ic cbm avg_cc,0.0929523317900906,390.94654441502644,
+classes,ant,RF,3782077083,filter,19,20,wmc dit noc cbo rfc ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.033779222888128534,32.236530089052394,19.0
+classes,ant,RF,3782077083,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.005075133896131005,8.860694399045315,0.3
+classes,ant,RF,4243663886,hc,7,20,dit cbo lcom3 dam moa cbm max_cc,0.12042858495347947,440.4296996818739,
+classes,ant,RF,4243663886,filter,17,20,wmc dit noc cbo rfc ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.011321361490613135,32.46127094590338,17.0
+classes,ant,RF,4243663886,l1,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,8.825079135945998,1.0
+classes,ant,RF,816404868,hc,15,20,wmc dit noc cbo rfc lcom ca lcom3 dam moa cam ic cbm max_cc avg_cc,0.07819805157825073,487.3115852592746,
+classes,ant,RF,816404868,filter,17,20,wmc dit noc cbo rfc ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.021442607161793623,31.465930941863917,17.0
+classes,ant,RF,816404868,l1,12,20,dit noc lcom ca npm lcom3 loc dam moa cam cbm amc,0.012163885611949254,8.660475202952512,0.03
+classes,ant,SVM,2584100470,hc,11,20,noc cbo rfc npm lcom3 loc dam moa cbm amc avg_cc,0.08376254390949359,15.34645640628878,
+classes,ant,SVM,2584100470,filter,17,20,wmc dit noc cbo rfc ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.020684052721627294,1.4608506408403628,17.0
+classes,ant,SVM,2584100470,l1,17,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa cam ic cbm amc avg_cc,0.011370597319437598,0.30108242196729407,0.1
+classes,ant,SVM,3421842211,hc,8,20,wmc dit noc lcom dam moa cam amc,0.08282831901781929,15.183963956835214,
+classes,ant,SVM,3421842211,filter,17,20,wmc dit noc cbo rfc ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.020684052721627294,1.1216081150923856,17.0
+classes,ant,SVM,3421842211,l1,17,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa cam ic cbm amc avg_cc,0.011370597319437598,0.29841168504208326,0.1
+classes,ant,SVM,3782077083,hc,13,20,dit noc cbo rfc npm lcom3 loc dam moa ic cbm amc avg_cc,0.07651299697366307,15.96035615587607,
+classes,ant,SVM,3782077083,filter,17,20,wmc dit noc cbo rfc ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.020684052721627294,1.116942981898319,17.0
+classes,ant,SVM,3782077083,l1,17,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa cam ic cbm amc avg_cc,0.011370597319437598,0.3014027400058694,0.1
+classes,ant,SVM,4243663886,hc,13,20,wmc dit rfc lcom lcom3 loc dam moa mfa cam cbm amc avg_cc,0.07409626006636519,14.99412287567975,
+classes,ant,SVM,4243663886,filter,17,20,wmc dit noc cbo rfc ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.020684052721627294,1.1425213369657286,17.0
+classes,ant,SVM,4243663886,l1,17,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa cam ic cbm amc avg_cc,0.011370597319437598,0.34297874802723527,0.1
+classes,ant,SVM,816404868,hc,12,20,wmc noc cbo rfc lcom3 loc dam moa cbm amc max_cc avg_cc,0.07547359905106063,17.014567103702575,
+classes,ant,SVM,816404868,filter,17,20,wmc dit noc cbo rfc ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.020684052721627294,1.631430852925405,17.0
+classes,ant,SVM,816404868,l1,17,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa cam ic cbm amc avg_cc,0.011370597319437598,0.48995727801229805,0.1
+classes,camel,LR,2584100470,hc,10,20,noc cbo lcom ca npm lcom3 dam cbm amc avg_cc,0.05138109678519154,14.031425232999027,
+classes,camel,LR,2584100470,filter,10,20,wmc rfc ce npm loc moa cam ic cbm amc,0.016621065577148042,5.690424970991444,10.0
+classes,camel,LR,2584100470,l1,18,20,wmc dit rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.003004498994321869,1.3242459450266324,0.1
+classes,camel,LR,3421842211,hc,15,20,wmc dit noc cbo lcom ca npm lcom3 loc dam ic cbm amc max_cc avg_cc,0.049771969766372715,15.29622308188118,
+classes,camel,LR,3421842211,filter,10,20,wmc rfc ce npm loc moa cam ic cbm amc,0.016621065577148042,6.228519080963451,10.0
+classes,camel,LR,3421842211,l1,18,20,wmc dit rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.003004498994321869,2.5423402360174805,0.1
+classes,camel,LR,3782077083,hc,11,20,noc cbo lcom npm lcom3 dam mfa ic cbm amc avg_cc,0.05160333134805015,15.666940720868297,
+classes,camel,LR,3782077083,filter,10,20,wmc rfc ce npm loc moa cam ic cbm amc,0.016621065577148042,8.287214680050965,10.0
+classes,camel,LR,3782077083,l1,18,20,wmc dit rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.003004498994321869,2.5029362729983404,0.1
+classes,camel,LR,4243663886,hc,13,20,wmc dit cbo lcom ca lcom3 loc dam ic cbm amc max_cc avg_cc,0.05393439845424447,15.70076149678789,
+classes,camel,LR,4243663886,filter,10,20,wmc rfc ce npm loc moa cam ic cbm amc,0.016621065577148042,5.478220604010858,10.0
+classes,camel,LR,4243663886,l1,18,20,wmc dit rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.003004498994321869,1.1217635460197926,0.1
+classes,camel,LR,816404868,hc,12,20,cbo lcom ce npm lcom3 loc dam ic cbm amc max_cc avg_cc,0.05045981427605584,17.05588190467097,
+classes,camel,LR,816404868,filter,10,20,wmc rfc ce npm loc moa cam ic cbm amc,0.016621065577148042,5.6403819740517065,10.0
+classes,camel,LR,816404868,l1,18,20,wmc dit rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.003004498994321869,1.361678286921233,0.1
+classes,camel,RF,2584100470,hc,7,20,noc rfc dam mfa cam cbm avg_cc,0.1033839812547585,446.0611203678127,
+classes,camel,RF,2584100470,filter,8,20,wmc rfc ce npm loc cam cbm amc,0.06447491386071363,31.45002706401283,8.0
+classes,camel,RF,2584100470,l1,12,20,rfc lcom ce npm loc dam moa cam ic cbm amc avg_cc,0.08081276358113068,8.805204824951943,0.03
+classes,camel,RF,3421842211,hc,7,20,dit noc rfc lcom3 cam cbm avg_cc,0.08332361162474317,405.911772027961,
+classes,camel,RF,3421842211,filter,8,20,wmc rfc ce npm loc cam cbm amc,0.03249934152153105,31.268910213082563,8.0
+classes,camel,RF,3421842211,l1,12,20,rfc lcom ce npm loc dam moa cam ic cbm amc avg_cc,0.053484431583242446,8.676690118096303,0.03
+classes,camel,RF,3782077083,hc,10,20,noc rfc npm dam moa mfa ic cbm amc avg_cc,0.07442283726308518,464.69304049081984,
+classes,camel,RF,3782077083,filter,8,20,wmc rfc ce npm loc cam cbm amc,0.057318567417983045,31.07416581804864,8.0
+classes,camel,RF,3782077083,l1,12,20,rfc lcom ce npm loc dam moa cam ic cbm amc avg_cc,0.062259063527056686,8.689787173934747,0.03
+classes,camel,RF,4243663886,hc,7,20,lcom npm dam moa mfa cbm max_cc,0.07556088350246026,357.0027378840023,
+classes,camel,RF,4243663886,filter,8,20,wmc rfc ce npm loc cam cbm amc,0.04200267810583764,31.40169385203626,8.0
+classes,camel,RF,4243663886,l1,12,20,rfc lcom ce npm loc dam moa cam ic cbm amc avg_cc,0.06455316132424649,8.514209513086826,0.03
+classes,camel,RF,816404868,hc,12,20,noc npm lcom3 loc dam moa mfa cam ic cbm max_cc avg_cc,0.07173609327755487,490.2626103729417,
+classes,camel,RF,816404868,filter,9,20,wmc rfc ce npm loc cam ic cbm amc,0.03553509959884847,31.816539853054564,9.0
+classes,camel,RF,816404868,l1,12,20,rfc lcom ce npm loc dam moa cam ic cbm amc avg_cc,0.059534938109014404,8.601410068920814,0.03
+classes,camel,SVM,2584100470,hc,15,20,wmc dit noc cbo lcom ca npm lcom3 loc moa ic cbm amc max_cc avg_cc,0.06635625469288456,14.106514280254487,
+classes,camel,SVM,2584100470,filter,14,20,wmc dit cbo rfc ce npm loc moa mfa cam ic cbm amc max_cc,0.015227780506687022,1.5453619172330946,14.0
+classes,camel,SVM,2584100470,l1,18,20,wmc dit rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.013149838943015274,0.32030480704270303,0.1
+classes,camel,SVM,3421842211,hc,15,20,wmc dit noc cbo lcom ca npm lcom3 loc moa ic cbm amc max_cc avg_cc,0.06635625469288456,14.728631783800665,
+classes,camel,SVM,3421842211,filter,14,20,wmc dit cbo rfc ce npm loc moa mfa cam ic cbm amc max_cc,0.015227780506687022,1.2623226779978722,14.0
+classes,camel,SVM,3421842211,l1,18,20,wmc dit rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.013149838943015274,0.3052179549122229,0.1
+classes,camel,SVM,3782077083,hc,15,20,wmc dit noc cbo lcom ca npm lcom3 loc moa ic cbm amc max_cc avg_cc,0.06635625469288456,15.24089479324175,
+classes,camel,SVM,3782077083,filter,14,20,wmc dit cbo rfc ce npm loc moa mfa cam ic cbm amc max_cc,0.015227780506687022,1.116302119975444,14.0
+classes,camel,SVM,3782077083,l1,18,20,wmc dit rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.013149838943015274,0.29172740795183927,0.1
+classes,camel,SVM,4243663886,hc,11,20,dit cbo lcom ca npm lcom3 loc ic cbm amc avg_cc,0.07415699465799172,14.907788878248539,
+classes,camel,SVM,4243663886,filter,14,20,wmc dit cbo rfc ce npm loc moa mfa cam ic cbm amc max_cc,0.015227780506687022,1.0345555481035262,14.0
+classes,camel,SVM,4243663886,l1,18,20,wmc dit rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.013149838943015274,0.39773827005410567,0.1
+classes,camel,SVM,816404868,hc,15,20,wmc dit noc cbo lcom ca npm lcom3 loc moa ic cbm amc max_cc avg_cc,0.06635625469288456,16.8822698808508,
+classes,camel,SVM,816404868,filter,14,20,wmc dit cbo rfc ce npm loc moa mfa cam ic cbm amc max_cc,0.015227780506687022,1.9695281049935147,14.0
+classes,camel,SVM,816404868,l1,18,20,wmc dit rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.013149838943015274,0.5696516919415444,0.1
+classes,ivy,LR,2584100470,hc,15,20,wmc noc cbo rfc lcom ca ce npm lcom3 loc dam mfa ic cbm amc,0.042846705863777174,16.904378838138655,
+classes,ivy,LR,2584100470,filter,9,20,wmc rfc ce npm loc moa cam cbm amc,0.0239158572198451,5.263218857930042,9.0
+classes,ivy,LR,2584100470,l1,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,-0.0009021350996269717,1.7563010159647092,1.0
+classes,ivy,LR,3421842211,hc,15,20,wmc noc cbo rfc lcom ca ce npm lcom3 loc dam mfa ic cbm amc,0.042846705863777174,16.45630671805702,
+classes,ivy,LR,3421842211,filter,9,20,wmc rfc ce npm loc moa cam cbm amc,0.0239158572198451,5.517992959183175,9.0
+classes,ivy,LR,3421842211,l1,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,-0.0009021350996269717,1.7822825781186111,1.0
+classes,ivy,LR,3782077083,hc,15,20,wmc noc cbo rfc lcom ca ce npm lcom3 loc dam mfa ic cbm amc,0.042846705863777174,17.112178321985994,
+classes,ivy,LR,3782077083,filter,9,20,wmc rfc ce npm loc moa cam cbm amc,0.0239158572198451,5.663648068031762,9.0
+classes,ivy,LR,3782077083,l1,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,-0.0009021350996269717,1.303453310043551,1.0
+classes,ivy,LR,4243663886,hc,11,20,wmc dit noc lcom npm lcom3 loc dam ic cbm amc,0.05433493571984738,15.646523398172576,
+classes,ivy,LR,4243663886,filter,9,20,wmc rfc ce npm loc moa cam cbm amc,0.0239158572198451,3.553428450191859,9.0
+classes,ivy,LR,4243663886,l1,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,-0.0009021350996269717,1.0191988300066441,1.0
+classes,ivy,LR,816404868,hc,13,20,wmc noc cbo rfc ca ce npm lcom3 loc dam mfa cbm amc,0.0473499858865537,18.789978722983506,
+classes,ivy,LR,816404868,filter,9,20,wmc rfc ce npm loc moa cam cbm amc,0.0239158572198451,4.81869849585928,9.0
+classes,ivy,LR,816404868,l1,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,-0.0009021350996269717,1.9267780150403269,1.0
+classes,ivy,RF,2584100470,hc,9,20,wmc dit rfc npm loc dam mfa cbm max_cc,0.04651405356175617,263.1924268171715,
+classes,ivy,RF,2584100470,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,36.013315367046744,20.0
+classes,ivy,RF,2584100470,l1,19,20,wmc dit noc cbo rfc lcom ca npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,-0.007833115402741425,9.642964952916373,0.3
+classes,ivy,RF,3421842211,hc,7,20,dit noc lcom3 dam moa cam cbm,0.08220596527507588,495.7616256918991,
+classes,ivy,RF,3421842211,filter,19,20,wmc dit noc cbo rfc lcom ca ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.00040690659140443786,36.6348248719587,19.0
+classes,ivy,RF,3421842211,l1,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.010426660551889788,9.771939918107819,1.0
+classes,ivy,RF,3782077083,hc,9,20,dit ca ce lcom3 moa mfa cam ic cbm,0.083946692957331,489.4532412227709,
+classes,ivy,RF,3782077083,filter,18,20,wmc dit cbo rfc lcom ca ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.00042497801107599376,36.09884791111108,18.0
+classes,ivy,RF,3782077083,l1,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,-0.002496134285777857,9.650922841043212,1.0
+classes,ivy,RF,4243663886,hc,8,20,dit lcom3 dam moa mfa cbm max_cc avg_cc,0.08462980941797817,487.31107804668136,
+classes,ivy,RF,4243663886,filter,18,20,wmc dit cbo rfc lcom ca ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.01419292014920999,36.22735753993038,18.0
+classes,ivy,RF,4243663886,l1,19,20,wmc dit noc cbo rfc lcom ca npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.011782363472285604,9.69884371891385,0.3
+classes,ivy,RF,816404868,hc,13,20,wmc noc cbo rfc ca lcom3 loc dam moa mfa cam cbm avg_cc,0.05474923373032059,405.08564014013973,
+classes,ivy,RF,816404868,filter,3,20,loc cbm amc,0.008172649898220169,35.892189272039104,3.0
+classes,ivy,RF,816404868,l1,17,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa cam ic cbm amc avg_cc,0.003589734637125558,9.639963480993174,0.1
+classes,ivy,SVM,2584100470,hc,12,20,wmc noc cbo rfc lcom npm lcom3 loc dam moa cbm avg_cc,0.04458624429733404,16.017092961934395,
+classes,ivy,SVM,2584100470,filter,6,20,rfc npm loc cam cbm amc,0.02408708233570217,1.5678126129205339,6.0
+classes,ivy,SVM,2584100470,l1,19,20,wmc dit noc cbo rfc lcom ca npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.00042428489812623704,0.29871142405318096,0.3
+classes,ivy,SVM,3421842211,hc,15,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam ic cbm amc,0.04167292290796562,15.687946546298917,
+classes,ivy,SVM,3421842211,filter,6,20,rfc npm loc cam cbm amc,0.02408708233570217,1.1864513148320839,6.0
+classes,ivy,SVM,3421842211,l1,19,20,wmc dit noc cbo rfc lcom ca npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.00042428489812623704,0.32101591397076845,0.3
+classes,ivy,SVM,3782077083,hc,15,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam ic cbm amc,0.04167292290796562,17.39703841251321,
+classes,ivy,SVM,3782077083,filter,6,20,rfc npm loc cam cbm amc,0.02408708233570217,1.1596334300702438,6.0
+classes,ivy,SVM,3782077083,l1,19,20,wmc dit noc cbo rfc lcom ca npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.00042428489812623704,0.31493437296012416,0.3
+classes,ivy,SVM,4243663886,hc,6,20,lcom npm dam mfa cbm amc,0.06917831597816312,16.19442367227748,
+classes,ivy,SVM,4243663886,filter,6,20,rfc npm loc cam cbm amc,0.02408708233570217,1.1714612470241264,6.0
+classes,ivy,SVM,4243663886,l1,19,20,wmc dit noc cbo rfc lcom ca npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.00042428489812623704,0.37578052893513814,0.3
+classes,ivy,SVM,816404868,hc,13,20,wmc noc cbo rfc lcom ca npm loc dam moa mfa cbm amc,0.06013007555319616,19.04859638318885,
+classes,ivy,SVM,816404868,filter,6,20,rfc npm loc cam cbm amc,0.02408708233570217,1.612785078061279,6.0
+classes,ivy,SVM,816404868,l1,19,20,wmc dit noc cbo rfc lcom ca npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.00042428489812623704,0.6254800559254363,0.3
+classes,jedit,LR,2584100470,hc,8,20,cbo rfc npm lcom3 loc dam mfa cbm,0.05314138473114033,16.6205417761812,
+classes,jedit,LR,2584100470,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,5.384582284837961,20.0
+classes,jedit,LR,2584100470,l1,11,20,dit noc ca lcom3 loc dam moa cam cbm amc max_cc,0.019740580760060494,1.8134262239327654,0.03
+classes,jedit,LR,3421842211,hc,8,20,dit noc cbo rfc lcom3 loc dam moa,0.05426948022399869,16.328255995351356,
+classes,jedit,LR,3421842211,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,5.043306039005984,20.0
+classes,jedit,LR,3421842211,l1,11,20,dit noc ca lcom3 loc dam moa cam cbm amc max_cc,0.019740580760060494,1.7127088870620355,0.03
+classes,jedit,LR,3782077083,hc,10,20,rfc ce npm lcom3 loc dam moa mfa ic cbm,0.05785442974091537,16.941369745705742,
+classes,jedit,LR,3782077083,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,5.693913184048142,20.0
+classes,jedit,LR,3782077083,l1,11,20,dit noc ca lcom3 loc dam moa cam cbm amc max_cc,0.019740580760060494,1.5966090399306267,0.03
+classes,jedit,LR,4243663886,hc,10,20,rfc npm lcom3 loc dam moa mfa cbm max_cc avg_cc,0.05691964341165551,17.48489272367442,
+classes,jedit,LR,4243663886,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,3.7087647971347906,20.0
+classes,jedit,LR,4243663886,l1,11,20,dit noc ca lcom3 loc dam moa cam cbm amc max_cc,0.019740580760060494,0.7990453621023335,0.03
+classes,jedit,LR,816404868,hc,10,20,wmc noc cbo npm lcom3 loc dam moa ic cbm,0.05148215200806422,18.327820420090575,
+classes,jedit,LR,816404868,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,4.779509169864468,20.0
+classes,jedit,LR,816404868,l1,11,20,dit noc ca lcom3 loc dam moa cam cbm amc max_cc,0.019740580760060494,1.6205284799798392,0.03
+classes,jedit,RF,2584100470,hc,6,20,dit noc lcom3 loc dam mfa,0.06698605806395647,395.4155437464942,
+classes,jedit,RF,2584100470,filter,4,20,wmc rfc loc cbm,0.015219358668766947,33.97315148409689,4.0
+classes,jedit,RF,2584100470,l1,18,20,wmc dit noc rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc,0.03595202601769909,9.14807124901563,0.1
+classes,jedit,RF,3421842211,hc,8,20,noc rfc lcom lcom3 loc dam moa amc,0.09963044442834319,399.87906822096556,
+classes,jedit,RF,3421842211,filter,4,20,wmc rfc loc cbm,0.018717301483075197,34.4098057509982,4.0
+classes,jedit,RF,3421842211,l1,11,20,dit noc ca lcom3 loc dam moa cam cbm amc max_cc,0.03834205869405889,8.901596999086905,0.03
+classes,jedit,RF,3782077083,hc,10,20,rfc ce npm lcom3 loc dam moa mfa ic cbm,0.09449900873586628,507.2786164354766,
+classes,jedit,RF,3782077083,filter,4,20,wmc rfc loc cbm,0.027639920777080634,34.38495228998363,4.0
+classes,jedit,RF,3782077083,l1,11,20,dit noc ca lcom3 loc dam moa cam cbm amc max_cc,0.04691176114625964,8.942454650939908,0.03
+classes,jedit,RF,4243663886,hc,8,20,npm lcom3 dam moa mfa cbm max_cc avg_cc,0.07568098307687138,361.0683911947999,
+classes,jedit,RF,4243663886,filter,4,20,wmc rfc loc cbm,0.013798480791237577,33.79662025894504,4.0
+classes,jedit,RF,4243663886,l1,11,20,dit noc ca lcom3 loc dam moa cam cbm amc max_cc,0.02708182724233596,9.084685577079654,0.03
+classes,jedit,RF,816404868,hc,12,20,wmc noc ce lcom3 loc dam moa cam ic cbm max_cc avg_cc,0.07671545669399382,492.2408746863948,
+classes,jedit,RF,816404868,filter,4,20,wmc rfc loc cbm,0.03124514085396507,33.86216561595211,4.0
+classes,jedit,RF,816404868,l1,11,20,dit noc ca lcom3 loc dam moa cam cbm amc max_cc,0.03613818292445803,9.039252161979675,0.03
+classes,jedit,SVM,2584100470,hc,8,20,wmc rfc lcom npm lcom3 loc dam max_cc,0.059220201472828,16.311997807002626,
+classes,jedit,SVM,2584100470,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.3246349230175838,20.0
+classes,jedit,SVM,2584100470,l1,11,20,dit noc ca lcom3 loc dam moa cam cbm amc max_cc,0.01784894400971737,0.2919202330522239,0.03
+classes,jedit,SVM,3421842211,hc,15,20,wmc dit rfc lcom ca npm lcom3 loc dam moa ic cbm amc max_cc avg_cc,0.04906078578791942,16.328106450731866,
+classes,jedit,SVM,3421842211,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.1497440179809928,20.0
+classes,jedit,SVM,3421842211,l1,11,20,dit noc ca lcom3 loc dam moa cam cbm amc max_cc,0.01784894400971737,0.3373556850128807,0.03
+classes,jedit,SVM,3782077083,hc,10,20,rfc ca ce npm lcom3 loc dam mfa ic cbm,0.05724551357186122,17.08003956155153,
+classes,jedit,SVM,3782077083,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.1632280569756404,20.0
+classes,jedit,SVM,3782077083,l1,11,20,dit noc ca lcom3 loc dam moa cam cbm amc max_cc,0.01784894400971737,0.3074974389746785,0.03
+classes,jedit,SVM,4243663886,hc,9,20,rfc lcom npm lcom3 loc dam moa mfa cbm,0.0570162901000191,16.372498434968293,
+classes,jedit,SVM,4243663886,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.1116469720145687,20.0
+classes,jedit,SVM,4243663886,l1,11,20,dit noc ca lcom3 loc dam moa cam cbm amc max_cc,0.01784894400971737,0.3305921379942447,0.03
+classes,jedit,SVM,816404868,hc,10,20,noc ce lcom3 loc dam moa ic cbm max_cc avg_cc,0.05668561578128298,17.574263417627662,
+classes,jedit,SVM,816404868,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.7899383399053477,20.0
+classes,jedit,SVM,816404868,l1,11,20,dit noc ca lcom3 loc dam moa cam cbm amc max_cc,0.01784894400971737,0.3540090320748277,0.03
+classes,log4j,LR,2584100470,hc,8,20,cbo rfc lcom npm lcom3 loc dam cbm,0.04542835556734534,16.707876618078444,
+classes,log4j,LR,2584100470,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,5.8420335510745645,20.0
+classes,log4j,LR,2584100470,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0034346122832672743,1.5284268289688043,0.1
+classes,log4j,LR,3421842211,hc,10,20,wmc dit lcom lcom3 dam moa mfa cam cbm amc,0.055694578010056034,16.895132372388616,
+classes,log4j,LR,3421842211,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,6.172544679138809,20.0
+classes,log4j,LR,3421842211,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0034346122832672743,1.704355905065313,0.1
+classes,log4j,LR,3782077083,hc,12,20,rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm,0.04660412210955442,17.123634617426433,
+classes,log4j,LR,3782077083,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,6.0698884458397515,20.0
+classes,log4j,LR,3782077083,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.002008769057116666,1.7729495169478469,0.1
+classes,log4j,LR,4243663886,hc,11,20,wmc rfc lcom npm lcom3 loc dam moa mfa cbm amc,0.05118368732928827,17.40477446373552,
+classes,log4j,LR,4243663886,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,2.8832356139901094,20.0
+classes,log4j,LR,4243663886,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0034346122832672743,1.0809155440074392,0.1
+classes,log4j,LR,816404868,hc,11,20,wmc noc cbo rfc lcom ce loc dam mfa cbm avg_cc,0.04577558178145111,18.644326048262883,
+classes,log4j,LR,816404868,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,5.495767689892091,20.0
+classes,log4j,LR,816404868,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0034346122832672743,1.2808991679921746,0.1
+classes,log4j,RF,2584100470,hc,6,20,cbo rfc lcom3 loc dam cbm,0.07367078623833616,513.977853331191,
+classes,log4j,RF,2584100470,filter,19,20,wmc dit noc cbo rfc lcom ca ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.008257240383936382,36.71299795707455,19.0
+classes,log4j,RF,2584100470,l1,7,20,ce npm loc dam cam cbm amc,-0.004051526833332514,9.806039826013148,0.01
+classes,log4j,RF,3421842211,hc,11,20,dit noc rfc lcom3 dam moa mfa cam cbm max_cc avg_cc,0.044286120207070984,427.96462165768025,
+classes,log4j,RF,3421842211,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,36.79089460882824,20.0
+classes,log4j,RF,3421842211,l1,7,20,ce npm loc dam cam cbm amc,0.003473009399345625,9.86004674504511,0.01
+classes,log4j,RF,3782077083,hc,12,20,dit rfc ca ce lcom3 dam moa mfa cam ic cbm max_cc,0.04246471603727339,363.0702166293049,
+classes,log4j,RF,3782077083,filter,18,20,wmc dit cbo rfc lcom ca ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.005132359231398806,36.49130068795057,18.0
+classes,log4j,RF,3782077083,l1,19,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa cam ic cbm amc max_cc avg_cc,-0.00271359981622403,9.992063509998843,1.0
+classes,log4j,RF,4243663886,hc,3,20,lcom3 dam cbm,0.08014407008045911,389.64001711801393,
+classes,log4j,RF,4243663886,filter,17,20,wmc dit cbo rfc ca ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.010367474651308967,36.299200584122445,17.0
+classes,log4j,RF,4243663886,l1,13,20,dit noc cbo lcom ce npm loc dam moa mfa cam cbm amc,0.016216173618177634,9.90614703699248,0.03
+classes,log4j,RF,816404868,hc,10,20,noc cbo rfc ca loc dam moa mfa cam cbm,0.06730837046750222,450.7587636357639,
+classes,log4j,RF,816404868,filter,17,20,wmc dit cbo rfc ca ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.022307642799793498,36.466286412090994,17.0
+classes,log4j,RF,816404868,l1,18,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa cam ic cbm amc max_cc avg_cc,0.021568277196290092,9.891962560999673,0.3
+classes,log4j,SVM,2584100470,hc,8,20,noc cbo rfc lcom npm loc dam cbm,0.04373515549602103,16.171418684825767,
+classes,log4j,SVM,2584100470,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.6243685440858826,20.0
+classes,log4j,SVM,2584100470,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0020718775109386245,0.31305739691015333,0.1
+classes,log4j,SVM,3421842211,hc,15,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa cbm amc,0.033986644673637656,15.892059905687347,
+classes,log4j,SVM,3421842211,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.1941210140357725,20.0
+classes,log4j,SVM,3421842211,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0020718775109386245,0.33481384301558137,0.1
+classes,log4j,SVM,3782077083,hc,10,20,rfc lcom ca ce npm lcom3 loc moa mfa cbm,0.04083593967286339,17.37718255247455,
+classes,log4j,SVM,3782077083,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.0800266099977307,20.0
+classes,log4j,SVM,3782077083,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0015761106161011895,0.32938140496844426,0.1
+classes,log4j,SVM,4243663886,hc,7,20,cbo lcom npm dam moa cbm amc,0.050096166118163116,16.50262482778635,
+classes,log4j,SVM,4243663886,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.218865712697152,20.0
+classes,log4j,SVM,4243663886,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0020718775109386245,0.4472741789650172,0.1
+classes,log4j,SVM,816404868,hc,13,20,wmc noc rfc lcom ca ce lcom3 loc dam moa mfa cbm amc,0.04108353538845369,18.391675022547133,
+classes,log4j,SVM,816404868,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.61879469914129,20.0
+classes,log4j,SVM,816404868,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0020718775109386245,0.5931274450267665,0.1
+classes,lucene,LR,2584100470,hc,10,20,noc cbo ca npm lcom3 dam cam ic cbm amc,0.035083026924380034,16.45918434660416,
+classes,lucene,LR,2584100470,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,5.38858365296619,20.0
+classes,lucene,LR,2584100470,l1,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.002892559174098752,1.8931841650046408,1.0
+classes,lucene,LR,3421842211,hc,8,20,wmc dit ce lcom3 dam moa cam amc,0.024972943658243707,16.3343871277757,
+classes,lucene,LR,3421842211,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,6.406487071129959,20.0
+classes,lucene,LR,3421842211,l1,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.002892559174098752,1.7902526098769158,1.0
+classes,lucene,LR,3782077083,hc,13,20,noc cbo lcom ca npm lcom3 dam moa mfa cam ic cbm amc,0.02715293371013841,17.052727426809724,
+classes,lucene,LR,3782077083,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,6.077437883883249,20.0
+classes,lucene,LR,3782077083,l1,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.002892559174098752,1.6657549300580285,1.0
+classes,lucene,LR,4243663886,hc,11,20,wmc lcom ce npm lcom3 loc dam mfa ic cbm amc,0.03433010116017704,17.457267415127717,
+classes,lucene,LR,4243663886,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,3.8112439900287427,20.0
+classes,lucene,LR,4243663886,l1,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.002892559174098752,0.9712985889636911,1.0
+classes,lucene,LR,816404868,hc,10,20,noc ce npm lcom3 dam ic cbm amc max_cc avg_cc,0.03591974527165914,18.383961802755948,
+classes,lucene,LR,816404868,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,4.9471588840242475,20.0
+classes,lucene,LR,816404868,l1,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.002892559174098752,2.0606870730407536,1.0
+classes,lucene,RF,2584100470,hc,8,20,dit cbo rfc lcom3 dam mfa cam cbm,0.09058249137530314,386.59644825645955,
+classes,lucene,RF,2584100470,filter,3,20,loc cbm amc,0.01697037258134118,35.46661508898251,3.0
+classes,lucene,RF,2584100470,l1,6,20,npm loc dam cam cbm amc,0.003818746176811952,9.577521702973172,0.01
+classes,lucene,RF,3421842211,hc,8,20,dit noc rfc lcom3 dam moa mfa cbm,0.08540368178908353,487.3183629200212,
+classes,lucene,RF,3421842211,filter,11,20,wmc rfc ce npm loc moa cam ic cbm amc max_cc,0.018824861445119905,35.5303413910442,11.0
+classes,lucene,RF,3421842211,l1,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0067398105110116,9.420319997065235,1.0
+classes,lucene,RF,3782077083,hc,10,20,noc ca ce lcom3 dam moa mfa cam ic cbm,0.10499130600026282,520.9942486902582,
+classes,lucene,RF,3782077083,filter,12,20,wmc dit rfc ce npm loc moa cam ic cbm amc max_cc,0.02500857480450111,35.282068173983134,12.0
+classes,lucene,RF,3782077083,l1,14,20,dit noc lcom npm lcom3 loc dam moa mfa cam ic cbm amc max_cc,0.012524315804585268,9.56153510400327,0.03
+classes,lucene,RF,4243663886,hc,7,20,dit noc dam moa cbm max_cc avg_cc,0.10513051747686461,417.38089495769236,
+classes,lucene,RF,4243663886,filter,3,20,loc cbm amc,0.022568763165231223,35.18207420600811,3.0
+classes,lucene,RF,4243663886,l1,14,20,dit noc lcom npm lcom3 loc dam moa mfa cam ic cbm amc max_cc,0.011968226603786006,9.51432057103375,0.03
+classes,lucene,RF,816404868,hc,13,20,wmc dit noc ce loc dam moa cam ic cbm amc max_cc avg_cc,0.02988334759769267,337.2852204220835,
+classes,lucene,RF,816404868,filter,17,20,wmc dit cbo rfc ca ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.009753517189263962,35.43805627099937,17.0
+classes,lucene,RF,816404868,l1,14,20,dit noc lcom npm lcom3 loc dam moa mfa cam ic cbm amc max_cc,0.0062993595992090826,9.409283588000108,0.03
+classes,lucene,SVM,2584100470,hc,8,20,noc cbo npm lcom3 dam ic cbm amc,0.03722825943666783,15.851491733861621,
+classes,lucene,SVM,2584100470,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.387458158947993,20.0
+classes,lucene,SVM,2584100470,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.003523922130613061,0.31206144200405106,0.3
+classes,lucene,SVM,3421842211,hc,15,20,wmc cbo rfc lcom ca ce lcom3 loc dam mfa ic cbm amc max_cc avg_cc,0.03122002906651483,16.012851826439146,
+classes,lucene,SVM,3421842211,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.1989794308319688,20.0
+classes,lucene,SVM,3421842211,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.003523922130613061,0.34493010595906526,0.3
+classes,lucene,SVM,3782077083,hc,15,20,wmc cbo rfc lcom ca ce lcom3 loc dam mfa ic cbm amc max_cc avg_cc,0.03122002906651483,17.181766291731037,
+classes,lucene,SVM,3782077083,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.0771215161075816,20.0
+classes,lucene,SVM,3782077083,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.003523922130613061,0.3613627889426425,0.3
+classes,lucene,SVM,4243663886,hc,9,20,cbo lcom ca npm lcom3 dam mfa cbm amc,0.05374956829699448,16.51422318990808,
+classes,lucene,SVM,4243663886,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.0557829778990708,20.0
+classes,lucene,SVM,4243663886,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.003523922130613061,0.3858574369805865,0.3
+classes,lucene,SVM,816404868,hc,15,20,wmc noc lcom ce npm lcom3 loc dam moa mfa ic cbm amc max_cc avg_cc,0.03574282627808087,17.03251386078773,
+classes,lucene,SVM,816404868,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.7689136242843233,20.0
+classes,lucene,SVM,816404868,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.003523922130613061,0.6362622720189393,0.3
+classes,synapse,LR,2584100470,hc,10,20,noc cbo rfc lcom npm lcom3 loc dam moa cbm,0.03620513418976923,16.73346965177916,
+classes,synapse,LR,2584100470,filter,9,20,wmc rfc ce npm loc cam cbm amc max_cc,0.0008393154864531904,6.413951103924774,9.0
+classes,synapse,LR,2584100470,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0045056815113187765,1.6956501560634933,0.3
+classes,synapse,LR,3421842211,hc,15,20,wmc noc cbo rfc lcom ca ce lcom3 loc dam moa mfa cbm amc max_cc,0.035644351330945206,16.63874358945759,
+classes,synapse,LR,3421842211,filter,9,20,wmc rfc ce npm loc cam cbm amc max_cc,0.0008393154864531904,5.908961398061365,9.0
+classes,synapse,LR,3421842211,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0045056815113187765,1.6569506659870967,0.3
+classes,synapse,LR,3782077083,hc,13,20,noc cbo rfc lcom npm lcom3 loc dam moa mfa ic cbm amc,0.03658464509917267,17.23143240524223,
+classes,synapse,LR,3782077083,filter,9,20,wmc rfc ce npm loc cam cbm amc max_cc,0.0008393154864531904,5.938254477980081,9.0
+classes,synapse,LR,3782077083,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0045056815113187765,1.6309154399787076,0.3
+classes,synapse,LR,4243663886,hc,13,20,wmc cbo rfc lcom ca npm lcom3 loc dam moa mfa cbm amc,0.046193973194852966,17.38419704930857,
+classes,synapse,LR,4243663886,filter,9,20,wmc rfc ce npm loc cam cbm amc max_cc,0.0008393154864531904,3.7216608660528436,9.0
+classes,synapse,LR,4243663886,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0045056815113187765,0.7217342599760741,0.3
+classes,synapse,LR,816404868,hc,13,20,wmc cbo rfc lcom ca ce lcom3 loc dam moa mfa cbm amc,0.04682284799369216,18.37782221182715,
+classes,synapse,LR,816404868,filter,9,20,wmc rfc ce npm loc cam cbm amc max_cc,0.0008393154864531904,5.426452822925057,9.0
+classes,synapse,LR,816404868,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0045056815113187765,1.5123604919062927,0.3
+classes,synapse,RF,2584100470,hc,8,20,dit rfc lcom3 dam mfa cam cbm avg_cc,0.07453691680337907,459.6757154701045,
+classes,synapse,RF,2584100470,filter,3,20,loc cbm amc,0.018128814476446778,36.57997955480823,3.0
+classes,synapse,RF,2584100470,l1,18,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc avg_cc,0.006794457675173116,9.72311404591892,0.1
+classes,synapse,RF,3421842211,hc,9,20,dit noc lcom3 dam moa cam ic cbm avg_cc,0.08337394564513348,485.83744754089275,
+classes,synapse,RF,3421842211,filter,11,20,wmc rfc ce npm loc moa cam ic cbm amc max_cc,0.024157505515904495,36.34686924208654,11.0
+classes,synapse,RF,3421842211,l1,18,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc avg_cc,0.013623433206524219,9.895636587985791,0.1
+classes,synapse,RF,3782077083,hc,10,20,dit ca ce lcom3 dam moa mfa cam ic cbm,0.11158252116102137,507.54711671709083,
+classes,synapse,RF,3782077083,filter,13,20,wmc cbo rfc ce npm loc moa cam ic cbm amc max_cc avg_cc,0.019941361826553816,36.493487510073464,13.0
+classes,synapse,RF,3782077083,l1,18,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc avg_cc,0.014732138563761155,10.07158306997735,0.1
+classes,synapse,RF,4243663886,hc,7,20,dit npm dam moa mfa cbm avg_cc,0.0635731378435062,477.7287238156423,
+classes,synapse,RF,4243663886,filter,11,20,wmc rfc ce npm loc moa cam ic cbm amc max_cc,0.025587372372565698,36.61309310205979,11.0
+classes,synapse,RF,4243663886,l1,18,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc avg_cc,0.019015368594795357,10.063814484106842,0.1
+classes,synapse,RF,816404868,hc,12,20,wmc dit noc ce lcom3 dam moa cam ic cbm amc max_cc,0.06060219531440817,379.2018336580368,
+classes,synapse,RF,816404868,filter,11,20,wmc rfc ce npm loc moa cam ic cbm amc max_cc,0.05083625956332637,36.45332671189681,11.0
+classes,synapse,RF,816404868,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.020442409565432244,9.868791008018889,0.3
+classes,synapse,SVM,2584100470,hc,10,20,noc cbo rfc lcom ce npm lcom3 loc dam cbm,0.040187898585199666,16.595614819030743,
+classes,synapse,SVM,2584100470,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.2054067900171503,20.0
+classes,synapse,SVM,2584100470,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.002234268209653112,0.3084630310186185,0.3
+classes,synapse,SVM,3421842211,hc,15,20,wmc noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cbm amc,0.03956526954515216,16.10231540427776,
+classes,synapse,SVM,3421842211,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.1193540531094186,20.0
+classes,synapse,SVM,3421842211,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.002234268209653112,0.3219289900152944,0.3
+classes,synapse,SVM,3782077083,hc,15,20,wmc noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cbm amc,0.03956526954515216,17.271123480575625,
+classes,synapse,SVM,3782077083,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.2188337839324959,20.0
+classes,synapse,SVM,3782077083,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.002234268209653112,0.3169312779791653,0.3
+classes,synapse,SVM,4243663886,hc,9,20,lcom ce npm lcom3 dam moa mfa cbm amc,0.054419533212052534,16.228171612485312,
+classes,synapse,SVM,4243663886,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.183250529167708,20.0
+classes,synapse,SVM,4243663886,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.002234268209653112,0.33173816301859915,0.3
+classes,synapse,SVM,816404868,hc,13,20,wmc noc cbo rfc lcom ca lcom3 loc dam moa mfa cbm amc,0.04419048629181882,18.426034329342656,
+classes,synapse,SVM,816404868,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.9547432090039365,20.0
+classes,synapse,SVM,816404868,l1,19,20,wmc dit noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.002234268209653112,0.40853119804523885,0.3
+classes,velocity,LR,2584100470,hc,11,20,noc cbo rfc lcom npm lcom3 loc dam moa cbm avg_cc,0.04659310905956354,16.65498126298189,
+classes,velocity,LR,2584100470,filter,10,20,wmc rfc ce npm loc cam ic cbm amc max_cc,0.0068633106063061555,5.474549842940178,10.0
+classes,velocity,LR,2584100470,l1,13,20,noc cbo lcom npm lcom3 loc dam moa mfa cam cbm amc max_cc,0.01489797857297187,1.5404175459989347,0.03
+classes,velocity,LR,3421842211,hc,8,20,dit lcom npm lcom3 dam moa cam amc,0.03727405714379434,16.835995029250626,
+classes,velocity,LR,3421842211,filter,10,20,wmc rfc ce npm loc cam ic cbm amc max_cc,0.0068633106063061555,5.953086109017022,10.0
+classes,velocity,LR,3421842211,l1,13,20,noc cbo lcom npm lcom3 loc dam moa mfa cam cbm amc max_cc,0.01489797857297187,1.6245843330398202,0.03
+classes,velocity,LR,3782077083,hc,13,20,noc cbo rfc lcom npm lcom3 loc dam moa mfa cam ic cbm,0.04914551268161432,17.864574844075833,
+classes,velocity,LR,3782077083,filter,10,20,wmc rfc ce npm loc cam ic cbm amc max_cc,0.0068633106063061555,5.523579529777635,10.0
+classes,velocity,LR,3782077083,l1,13,20,noc cbo lcom npm lcom3 loc dam moa mfa cam cbm amc max_cc,0.01489797857297187,1.409718477865681,0.03
+classes,velocity,LR,4243663886,hc,9,20,lcom ce npm lcom3 dam moa mfa cbm amc,0.04911444981291402,17.28393830260029,
+classes,velocity,LR,4243663886,filter,10,20,wmc rfc ce npm loc cam ic cbm amc max_cc,0.0068633106063061555,3.3210295528406277,10.0
+classes,velocity,LR,4243663886,l1,13,20,noc cbo lcom npm lcom3 loc dam moa mfa cam cbm amc max_cc,0.01489797857297187,0.8240173900267109,0.03
+classes,velocity,LR,816404868,hc,13,20,wmc cbo rfc lcom ca ce lcom3 loc dam moa mfa cbm amc,0.05358934076621008,18.868810531741474,
+classes,velocity,LR,816404868,filter,10,20,wmc rfc ce npm loc cam ic cbm amc max_cc,0.0068633106063061555,5.713322971016169,10.0
+classes,velocity,LR,816404868,l1,13,20,noc cbo lcom npm lcom3 loc dam moa mfa cam cbm amc max_cc,0.01489797857297187,1.1145303169614635,0.03
+classes,velocity,RF,2584100470,hc,10,20,dit noc cbo rfc lcom3 loc dam cam cbm avg_cc,0.06728690265803887,436.12074266106356,
+classes,velocity,RF,2584100470,filter,12,20,wmc dit rfc ce npm loc moa cam ic cbm amc max_cc,0.021634298938826374,36.525581364985555,12.0
+classes,velocity,RF,2584100470,l1,6,20,npm loc dam cam cbm amc,0.03497440084691179,9.957744557003025,0.01
+classes,velocity,RF,3421842211,hc,6,20,dit lcom3 dam moa cbm avg_cc,0.08016743176243711,460.716024639667,
+classes,velocity,RF,3421842211,filter,11,20,wmc rfc ce npm loc moa cam ic cbm amc max_cc,0.011864074347824383,36.441368859959766,11.0
+classes,velocity,RF,3421842211,l1,6,20,npm loc dam cam cbm amc,0.022204007183937724,9.720396098971833,0.01
+classes,velocity,RF,3782077083,hc,11,20,wmc rfc ca ce lcom3 dam moa mfa cam ic cbm,0.07457250500489031,477.61821840377524,
+classes,velocity,RF,3782077083,filter,3,20,loc cbm amc,0.02380201266502463,36.41681973793311,3.0
+classes,velocity,RF,3782077083,l1,6,20,npm loc dam cam cbm amc,0.028242075257292415,9.897188591014128,0.01
+classes,velocity,RF,4243663886,hc,6,20,dam moa mfa cbm max_cc avg_cc,0.07504280350653937,381.4806268210523,
+classes,velocity,RF,4243663886,filter,11,20,wmc rfc ce npm loc moa cam ic cbm amc max_cc,0.020630674358657605,36.397288329084404,11.0
+classes,velocity,RF,4243663886,l1,6,20,npm loc dam cam cbm amc,0.018020215717746077,9.816511950048152,0.01
+classes,velocity,RF,816404868,hc,10,20,noc cbo rfc loc dam moa mfa cam cbm avg_cc,0.07222304657394231,570.6380619121483,
+classes,velocity,RF,816404868,filter,19,20,wmc dit noc cbo rfc lcom ca ce npm loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.02499353645896235,36.44555946800392,19.0
+classes,velocity,RF,816404868,l1,6,20,npm loc dam cam cbm amc,0.02318887890938641,9.81003473000601,0.01
+classes,velocity,SVM,2584100470,hc,10,20,noc cbo rfc lcom npm lcom3 loc dam moa cbm,0.04989266160013278,16.078085002314765,
+classes,velocity,SVM,2584100470,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.44042962603271,20.0
+classes,velocity,SVM,2584100470,l1,13,20,noc cbo lcom npm lcom3 loc dam moa mfa cam cbm amc max_cc,0.0158992129098863,0.31877904100110754,0.03
+classes,velocity,SVM,3421842211,hc,15,20,cbo rfc lcom npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.031566862429051046,14.994806873437483,
+classes,velocity,SVM,3421842211,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.1696980080450885,20.0
+classes,velocity,SVM,3421842211,l1,13,20,noc cbo lcom npm lcom3 loc dam moa mfa cam cbm amc max_cc,0.0158992129098863,0.32098030991619453,0.03
+classes,velocity,SVM,3782077083,hc,13,20,noc cbo rfc lcom npm lcom3 loc dam moa mfa ic cbm amc,0.04500159864814823,17.040067029069178,
+classes,velocity,SVM,3782077083,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.123021250066813,20.0
+classes,velocity,SVM,3782077083,l1,13,20,noc cbo lcom npm lcom3 loc dam moa mfa cam cbm amc max_cc,0.0158992129098863,0.33975240198196843,0.03
+classes,velocity,SVM,4243663886,hc,9,20,lcom ce npm lcom3 dam moa mfa cbm amc,0.060024565902046106,16.007423128641676,
+classes,velocity,SVM,4243663886,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.201371334027499,20.0
+classes,velocity,SVM,4243663886,l1,13,20,noc cbo lcom npm lcom3 loc dam moa mfa cam cbm amc max_cc,0.0158992129098863,0.4243364519206807,0.03
+classes,velocity,SVM,816404868,hc,13,20,wmc cbo rfc lcom ca ce lcom3 loc dam moa mfa cbm amc,0.04789349972012116,18.42416479293024,
+classes,velocity,SVM,816404868,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,1.749010250903666,20.0
+classes,velocity,SVM,816404868,l1,13,20,noc cbo lcom npm lcom3 loc dam moa mfa cam cbm amc max_cc,0.0158992129098863,0.46782773797167465,0.03
+classes,xalan,LR,2584100470,hc,10,20,wmc dit lcom npm loc dam cam ic amc max_cc,0.1009177990365026,15.475392492080573,
+classes,xalan,LR,2584100470,filter,3,20,wmc rfc cam,0.05443669678692102,4.954772578843404,3.0
+classes,xalan,LR,2584100470,l1,6,20,npm loc dam moa cam max_cc,0.05414331005012106,1.2449821819318458,0.01
+classes,xalan,LR,3421842211,hc,8,20,wmc dit lcom dam moa cam amc max_cc,0.09800484182210613,19.437845799606293,
+classes,xalan,LR,3421842211,filter,3,20,wmc rfc cam,0.05443669678692102,4.952827800996602,3.0
+classes,xalan,LR,3421842211,l1,6,20,npm loc dam moa cam max_cc,0.05414331005012106,2.0843333999509923,0.01
+classes,xalan,LR,3782077083,hc,8,20,cbo npm lcom3 dam mfa cam ic amc,0.08723459442745922,18.64712507009972,
+classes,xalan,LR,3782077083,filter,3,20,wmc rfc cam,0.05443669678692102,5.249560387863312,3.0
+classes,xalan,LR,3782077083,l1,6,20,npm loc dam moa cam max_cc,0.05414331005012106,1.100474750972353,0.01
+classes,xalan,LR,4243663886,hc,9,20,wmc dit lcom npm loc dam cam amc avg_cc,0.10024001024867314,15.762974325625692,
+classes,xalan,LR,4243663886,filter,3,20,wmc rfc cam,0.05443669678692102,3.295256498910021,3.0
+classes,xalan,LR,4243663886,l1,6,20,npm loc dam moa cam max_cc,0.05414331005012106,0.688517852104269,0.01
+classes,xalan,LR,816404868,hc,14,20,wmc noc cbo lcom npm loc dam moa mfa cam ic amc max_cc avg_cc,0.10305524279655755,17.19448016094975,
+classes,xalan,LR,816404868,filter,3,20,wmc rfc cam,0.05443669678692102,4.11718107300112,3.0
+classes,xalan,LR,816404868,l1,6,20,npm loc dam moa cam max_cc,0.05414331005012106,1.41665829916019,0.01
+classes,xalan,RF,2584100470,hc,10,20,wmc dit cbo ca npm loc dam mfa cam max_cc,0.005481555160860213,284.30374836636474,
+classes,xalan,RF,2584100470,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,31.88636550930096,20.0
+classes,xalan,RF,2584100470,l1,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,-0.010241808935057606,8.513755932101049,1.0
+classes,xalan,RF,3421842211,hc,7,20,wmc dit ca lcom3 moa cam amc,0.010081115499299437,325.14861400797963,
+classes,xalan,RF,3421842211,filter,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0,31.66252665198408,20.0
+classes,xalan,RF,3421842211,l1,17,20,wmc dit noc cbo rfc lcom npm lcom3 loc dam moa mfa cam ic cbm max_cc avg_cc,-0.0078839029550445,8.453523745993152,0.3
+classes,xalan,RF,3782077083,hc,18,20,wmc dit noc cbo lcom ca ce npm lcom3 loc dam moa mfa ic cbm amc max_cc avg_cc,0.015933630690423528,211.18677720910637,
+classes,xalan,RF,3782077083,filter,17,20,wmc noc cbo rfc lcom ca ce npm lcom3 loc moa cam ic cbm amc max_cc avg_cc,0.008565479532255615,31.696724206907675,17.0
+classes,xalan,RF,3782077083,l1,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,-0.0010953782908805637,8.506931656040251,1.0
+classes,xalan,RF,4243663886,hc,13,20,wmc dit noc cbo ca npm lcom3 loc dam mfa amc max_cc avg_cc,0.029393449789362897,402.4757546906476,
+classes,xalan,RF,4243663886,filter,18,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc moa cam ic cbm amc max_cc avg_cc,0.006228143041045575,31.91989456990268,18.0
+classes,xalan,RF,4243663886,l1,20,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.007280361195158097,8.57617039087927,1.0
+classes,xalan,RF,816404868,hc,14,20,wmc noc ce npm lcom3 loc dam moa cam ic cbm amc max_cc avg_cc,0.024810903544961904,312.20113949722145,
+classes,xalan,RF,816404868,filter,18,20,wmc dit noc cbo rfc lcom ca ce npm lcom3 loc moa cam ic cbm amc max_cc avg_cc,0.0006849786925647444,31.77300883299904,18.0
+classes,xalan,RF,816404868,l1,11,20,noc lcom npm lcom3 loc dam moa cam cbm max_cc avg_cc,0.0034564292341750097,8.507772774028126,0.03
+classes,xalan,SVM,2584100470,hc,10,20,wmc dit lcom npm loc dam moa cam max_cc avg_cc,0.0957645849265318,14.81783241435187,
+classes,xalan,SVM,2584100470,filter,4,20,wmc rfc loc cam,0.052108272199526115,1.2586050592944957,4.0
+classes,xalan,SVM,2584100470,l1,6,20,npm loc dam moa cam max_cc,0.05730991427528416,0.2739553339779377,0.01
+classes,xalan,SVM,3421842211,hc,8,20,dit lcom loc dam moa cam amc avg_cc,0.09321105060395161,14.304138479696121,
+classes,xalan,SVM,3421842211,filter,4,20,wmc rfc loc cam,0.052108272199526115,1.1095271991798654,4.0
+classes,xalan,SVM,3421842211,l1,6,20,npm loc dam moa cam max_cc,0.05730991427528416,0.30163952306611463,0.01
+classes,xalan,SVM,3782077083,hc,7,20,cbo npm dam mfa cam ic amc,0.08767600163721452,15.09760479972465,
+classes,xalan,SVM,3782077083,filter,4,20,wmc rfc loc cam,0.052108272199526115,1.070639525889419,4.0
+classes,xalan,SVM,3782077083,l1,6,20,npm loc dam moa cam max_cc,0.05730991427528416,0.29303351003909484,0.01
+classes,xalan,SVM,4243663886,hc,7,20,wmc lcom npm loc dam amc avg_cc,0.1023311553394484,15.319990988471545,
+classes,xalan,SVM,4243663886,filter,4,20,wmc rfc loc cam,0.052108272199526115,1.0301298119593412,4.0
+classes,xalan,SVM,4243663886,l1,6,20,npm loc dam moa cam max_cc,0.05730991427528416,0.3035744709777646,0.01
+classes,xalan,SVM,816404868,hc,12,20,wmc cbo lcom npm loc dam moa cam ic amc max_cc avg_cc,0.09420559289551896,17.227314400835894,
+classes,xalan,SVM,816404868,filter,4,20,wmc rfc loc cam,0.052108272199526115,1.7387573649757542,4.0
+classes,xalan,SVM,816404868,l1,6,20,npm loc dam moa cam max_cc,0.05730991427528416,0.4305445799836889,0.01
+classes,xerces,LR,2584100470,hc,6,20,npm lcom3 loc dam cam max_cc,0.14620451186426092,15.996404543344397,
+classes,xerces,LR,2584100470,filter,2,20,loc amc,0.11321460124151601,6.672835886885878,2.0
+classes,xerces,LR,2584100470,l1,13,20,noc cbo lcom ce npm lcom3 loc dam moa cam cbm amc avg_cc,0.05761265789583116,2.137071376957465,0.03
+classes,xerces,LR,3421842211,hc,8,20,ca lcom3 loc dam moa cam amc max_cc,0.1423622176387518,15.673693896504119,
+classes,xerces,LR,3421842211,filter,2,20,loc amc,0.11321460124151601,5.816630291054025,2.0
+classes,xerces,LR,3421842211,l1,13,20,noc cbo lcom ce npm lcom3 loc dam moa cam cbm amc avg_cc,0.05761265789583116,1.8238993019331247,0.03
+classes,xerces,LR,3782077083,hc,9,20,cbo npm lcom3 dam moa cam amc max_cc avg_cc,0.14450799070155396,16.029043809801806,
+classes,xerces,LR,3782077083,filter,2,20,loc amc,0.11321460124151601,5.99607007286977,2.0
+classes,xerces,LR,3782077083,l1,13,20,noc cbo lcom ce npm lcom3 loc dam moa cam cbm amc avg_cc,0.05761265789583116,1.556261961988639,0.03
+classes,xerces,LR,4243663886,hc,9,20,wmc lcom ca lcom3 loc dam amc max_cc avg_cc,0.14454143477373682,16.50706011726288,
+classes,xerces,LR,4243663886,filter,2,20,loc amc,0.11321460124151601,3.531881028902717,2.0
+classes,xerces,LR,4243663886,l1,13,20,noc cbo lcom ce npm lcom3 loc dam moa cam cbm amc avg_cc,0.05761265789583116,0.7167928119888529,0.03
+classes,xerces,LR,816404868,hc,10,20,noc cbo lcom3 loc dam moa cam amc max_cc avg_cc,0.15117727333172537,17.357042351039127,
+classes,xerces,LR,816404868,filter,2,20,loc amc,0.11321460124151601,5.353963449015282,2.0
+classes,xerces,LR,816404868,l1,13,20,noc cbo lcom ce npm lcom3 loc dam moa cam cbm amc avg_cc,0.05512820117271362,1.5601312529761344,0.03
+classes,xerces,RF,2584100470,hc,8,20,wmc dit npm lcom3 loc dam amc max_cc,0.10374237052633997,348.9223029674031,
+classes,xerces,RF,2584100470,filter,2,20,loc amc,0.0535559900099904,33.63731430401094,2.0
+classes,xerces,RF,2584100470,l1,7,20,ce npm loc dam cam cbm amc,0.026037233396972052,8.939206644077785,0.01
+classes,xerces,RF,3421842211,hc,7,20,rfc lcom3 loc dam moa cam amc,0.11466698466063135,481.2705351935583,
+classes,xerces,RF,3421842211,filter,3,20,rfc loc amc,0.0502771216505117,33.992817708989605,3.0
+classes,xerces,RF,3421842211,l1,7,20,ce npm loc dam cam cbm amc,0.048753460291461485,8.987480732030235,0.01
+classes,xerces,RF,3782077083,hc,6,20,rfc lcom lcom3 moa cam ic,0.12376656835905347,493.25565239496063,
+classes,xerces,RF,3782077083,filter,3,20,rfc loc amc,0.061544088892911776,33.98623371706344,3.0
+classes,xerces,RF,3782077083,l1,7,20,ce npm loc dam cam cbm amc,0.04031992620086997,8.999158776015975,0.01
+classes,xerces,RF,4243663886,hc,7,20,dit npm lcom3 loc dam moa max_cc,0.09381457201757144,492.22831748152385,
+classes,xerces,RF,4243663886,filter,3,20,rfc loc amc,0.04570879857512586,50.52349999308353,3.0
+classes,xerces,RF,4243663886,l1,7,20,ce npm loc dam cam cbm amc,0.027481877808852515,14.395804264990147,0.01
+classes,xerces,RF,816404868,hc,13,20,wmc noc rfc npm lcom3 loc dam moa cam ic amc max_cc avg_cc,0.07751897422443477,542.1779945570161,
+classes,xerces,RF,816404868,filter,3,20,rfc loc amc,0.048865483977192016,33.69990847998997,3.0
+classes,xerces,RF,816404868,l1,18,20,wmc noc cbo rfc lcom ce npm lcom3 loc dam moa mfa cam ic cbm amc max_cc avg_cc,0.0323031281863291,8.883369067974854,0.3
+classes,xerces,SVM,2584100470,hc,6,20,wmc lcom3 loc dam cam max_cc,0.14838349554536565,14.491447081731167,
+classes,xerces,SVM,2584100470,filter,2,20,loc amc,0.11602830579756568,1.2360521031077951,2.0
+classes,xerces,SVM,2584100470,l1,13,20,noc cbo lcom ce npm lcom3 loc dam moa cam cbm amc avg_cc,0.06258134586719247,0.3002081999438815,0.03
+classes,xerces,SVM,3421842211,hc,9,20,noc rfc lcom3 dam moa cam amc max_cc avg_cc,0.14701797799872482,13.832783956895582,
+classes,xerces,SVM,3421842211,filter,2,20,loc amc,0.11602830579756568,1.170510358933825,2.0
+classes,xerces,SVM,3421842211,l1,13,20,noc cbo lcom ce npm lcom3 loc dam moa cam cbm amc avg_cc,0.06258134586719247,0.32560939801624045,0.03
+classes,xerces,SVM,3782077083,hc,9,20,noc rfc lcom3 dam moa cam amc max_cc avg_cc,0.14701797799872482,15.62584281299496,
+classes,xerces,SVM,3782077083,filter,2,20,loc amc,0.11602830579756568,1.174746742064599,2.0
+classes,xerces,SVM,3782077083,l1,13,20,noc cbo lcom ce npm lcom3 loc dam moa cam cbm amc avg_cc,0.06258134586719247,0.32439473090926185,0.03
+classes,xerces,SVM,4243663886,hc,9,20,wmc lcom npm lcom3 loc dam amc max_cc avg_cc,0.1529929841850863,15.451752550550736,
+classes,xerces,SVM,4243663886,filter,2,20,loc amc,0.11602830579756568,1.1194433839409612,2.0
+classes,xerces,SVM,4243663886,l1,13,20,noc cbo lcom ce npm lcom3 loc dam moa cam cbm amc avg_cc,0.06258134586719247,0.30162183492211625,0.03
+classes,xerces,SVM,816404868,hc,12,20,wmc noc cbo lcom npm lcom3 loc dam moa amc max_cc avg_cc,0.1517411215753643,17.150373920158017,
+classes,xerces,SVM,816404868,filter,2,20,loc amc,0.11602830579756568,1.9275811139377765,2.0
+classes,xerces,SVM,816404868,l1,13,20,noc cbo lcom ce npm lcom3 loc dam moa cam cbm amc avg_cc,0.06137572603161509,0.40835909004090354,0.03
+commits,temporal,LR,2584100470,hc,8,12,la ld ns ndev age nuc aexp asexp,0.0434794928612906,43.56666338490322,
+commits,temporal,LR,2584100470,filter,12,12,la ld nf nd ns ent ndev age nuc aexp arexp asexp,0.0,6.1457106380257756,12.0
+commits,temporal,LR,2584100470,l1,10,12,la ld nf ns ent ndev age nuc aexp asexp,0.0017943212006201747,3.807969514047727,0.01
+commits,temporal,LR,3421842211,hc,8,12,la ld ns ndev age nuc aexp asexp,0.0434794928612906,42.8240939140087,
+commits,temporal,LR,3421842211,filter,12,12,la ld nf nd ns ent ndev age nuc aexp arexp asexp,0.0,5.98712520103436,12.0
+commits,temporal,LR,3421842211,l1,10,12,la ld nf ns ent ndev age nuc aexp asexp,0.0017943212006201747,4.4291614929097705,0.01
+commits,temporal,LR,3782077083,hc,8,12,la ld ns ndev age nuc aexp asexp,0.0434794928612906,54.29726939299144,
+commits,temporal,LR,3782077083,filter,12,12,la ld nf nd ns ent ndev age nuc aexp arexp asexp,0.0,5.6630267220316455,12.0
+commits,temporal,LR,3782077083,l1,10,12,la ld nf ns ent ndev age nuc aexp asexp,0.0017943212006201747,3.803542448906228,0.01
+commits,temporal,LR,4243663886,hc,8,12,la ld ns ndev age nuc aexp asexp,0.0434794928612906,43.69803275394952,
+commits,temporal,LR,4243663886,filter,12,12,la ld nf nd ns ent ndev age nuc aexp arexp asexp,0.0,6.602288237132598,12.0
+commits,temporal,LR,4243663886,l1,10,12,la ld nf ns ent ndev age nuc aexp asexp,0.0017943212006201747,4.013690985972062,0.01
+commits,temporal,LR,816404868,hc,8,12,la ld ns ndev age nuc aexp asexp,0.0434794928612906,50.78285219485406,
+commits,temporal,LR,816404868,filter,12,12,la ld nf nd ns ent ndev age nuc aexp arexp asexp,0.0,5.853396833932493,12.0
+commits,temporal,LR,816404868,l1,10,12,la ld nf ns ent ndev age nuc aexp asexp,0.0017943212006201747,3.908528133004438,0.01
+commits,temporal,RF,2584100470,hc,11,12,la ld nf ns ent ndev age nuc aexp arexp asexp,0.005825436957084595,3684.1173783770355,
+commits,temporal,RF,2584100470,filter,12,12,la ld nf nd ns ent ndev age nuc aexp arexp asexp,0.0,348.6971534600598,12.0
+commits,temporal,RF,2584100470,l1,10,12,la ld nf ns ent ndev age nuc aexp asexp,0.0013095131474071264,275.2687612909358,0.03
+commits,temporal,RF,3421842211,hc,9,12,la ld nf ent ndev age nuc arexp asexp,0.00669833338855591,4308.914152106154,
+commits,temporal,RF,3421842211,filter,12,12,la ld nf nd ns ent ndev age nuc aexp arexp asexp,0.0,349.16041027609026,12.0
+commits,temporal,RF,3421842211,l1,11,12,la ld nf ns ent ndev age nuc aexp arexp asexp,0.0,276.5539428219199,0.1
+commits,temporal,RF,3782077083,hc,10,12,la ld nf ns ndev age nuc aexp arexp asexp,0.0037033942871612657,4819.772842733917,
+commits,temporal,RF,3782077083,filter,12,12,la ld nf nd ns ent ndev age nuc aexp arexp asexp,0.0,348.98450338392286,12.0
+commits,temporal,RF,3782077083,l1,11,12,la ld nf ns ent ndev age nuc aexp arexp asexp,0.0,277.214886453934,0.1
+commits,temporal,RF,4243663886,hc,9,12,la ld nf ent ndev age nuc arexp asexp,0.005305031066555388,6139.519234837877,
+commits,temporal,RF,4243663886,filter,12,12,la ld nf nd ns ent ndev age nuc aexp arexp asexp,0.0,346.76895970199257,12.0
+commits,temporal,RF,4243663886,l1,10,12,la ld nf ns ent ndev age nuc aexp asexp,0.002121347521305994,276.80921626498457,0.03
+commits,temporal,RF,816404868,hc,10,12,la ld nd ns ent ndev age nuc arexp asexp,0.005441793310644427,4088.1621193451574,
+commits,temporal,RF,816404868,filter,12,12,la ld nf nd ns ent ndev age nuc aexp arexp asexp,0.0,347.649859415018,12.0
+commits,temporal,RF,816404868,l1,11,12,la ld nf ns ent ndev age nuc aexp arexp asexp,0.0,277.19460437004454,0.1
+commits,temporal,SVM,2584100470,hc,7,12,la ld ns ndev nuc aexp asexp,0.045873149668915925,50.42877139686607,
+commits,temporal,SVM,2584100470,filter,11,12,la ld nf nd ns ent ndev nuc aexp arexp asexp,0.0008526853785923993,4.4363359668059275,11.0
+commits,temporal,SVM,2584100470,l1,8,12,la ld ns ent ndev age nuc aexp,0.005644345013315399,3.6143093598657288,0.003
+commits,temporal,SVM,3421842211,hc,6,12,la ns ndev nuc arexp asexp,0.04614540563011099,54.62717814097414,
+commits,temporal,SVM,3421842211,filter,11,12,la ld nf nd ns ent ndev nuc aexp arexp asexp,0.0008526853785923993,4.365119044901803,11.0
+commits,temporal,SVM,3421842211,l1,8,12,la ld ns ent ndev age nuc aexp,0.005644345013315399,3.5006575590232387,0.003
+commits,temporal,SVM,3782077083,hc,7,12,la ld ns ndev nuc aexp asexp,0.045873149668915925,64.7151890679379,
+commits,temporal,SVM,3782077083,filter,11,12,la ld nf nd ns ent ndev nuc aexp arexp asexp,0.0008526853785923993,4.373492146842182,11.0
+commits,temporal,SVM,3782077083,l1,8,12,la ld ns ent ndev age nuc aexp,0.005644345013315399,3.6199962258688174,0.003
+commits,temporal,SVM,4243663886,hc,7,12,la ld ns ndev nuc aexp asexp,0.045873149668915925,44.16757658799179,
+commits,temporal,SVM,4243663886,filter,11,12,la ld nf nd ns ent ndev nuc aexp arexp asexp,0.0008526853785923993,4.35422356397612,11.0
+commits,temporal,SVM,4243663886,l1,8,12,la ld ns ent ndev age nuc aexp,0.005644345013315399,3.489970494003501,0.003
+commits,temporal,SVM,816404868,hc,6,12,la ns ndev nuc arexp asexp,0.04614540563011099,56.74754923360888,
+commits,temporal,SVM,816404868,filter,11,12,la ld nf nd ns ent ndev nuc aexp arexp asexp,0.0008526853785923993,6.058118411921896,11.0
+commits,temporal,SVM,816404868,l1,8,12,la ld ns ent ndev age nuc aexp,0.005644345013315399,4.114330393902492,0.003
