@@ -37,6 +37,8 @@ SEEDS = SEEDS_DEFENDIDA if os.environ.get('TCC_SEMENTES') == 'defendida' else se
 MODELS = ['LR', 'RF', 'SVM']
 FAMILY = {'apache/hadoop': 'hadoop', 'apache/hadoop-hdfs': 'hadoop', 'apache/hadoop-mapreduce': 'hadoop'}
 EPS = 1e-12
+# Hiperparâmetros da versão defendida; a análise (h) passa outros valores por `params`.
+PARAMS_PADRAO = {'LR': {'C': 1}, 'RF': {'min_samples_leaf': 1, 'max_features': 'sqrt'}, 'SVM': {'C': 1}}
 
 # ---------------------------------------------------------------- dados
 def load_classes():
@@ -86,30 +88,32 @@ def split(scenario, fold):
     return dev, test, JF, folds, ['project_id', 'family']
 
 # ---------------------------------------------------------------- modelos
-def make_model(name, seed):
+def make_model(name, seed, params=None):
     from sklearn.pipeline import make_pipeline
     from sklearn.impute import SimpleImputer
     from sklearn.preprocessing import StandardScaler
     from sklearn.linear_model import LogisticRegression
     from sklearn.ensemble import RandomForestClassifier
     from sklearn.svm import LinearSVC
+    p = {**PARAMS_PADRAO[name], **(params or {})}
+    assert set(p) == set(PARAMS_PADRAO[name]), f'parâmetro desconhecido para {name}: {sorted(set(p) - set(PARAMS_PADRAO[name]))}'
     if name == 'LR':
-        m = LogisticRegression(C=1, solver='lbfgs', max_iter=2000, class_weight='balanced', random_state=seed)
+        m = LogisticRegression(C=p['C'], solver='lbfgs', max_iter=2000, class_weight='balanced', random_state=seed)
     elif name == 'RF':
-        m = RandomForestClassifier(n_estimators=100, max_features='sqrt', max_depth=None,
-                                   class_weight='balanced', n_jobs=1, random_state=seed)
+        m = RandomForestClassifier(n_estimators=100, max_features=p['max_features'], max_depth=None,
+                                   min_samples_leaf=p['min_samples_leaf'], class_weight='balanced', n_jobs=1, random_state=seed)
     else:
-        m = LinearSVC(C=1, dual=False, max_iter=10000, penalty='l2', loss='squared_hinge',
+        m = LinearSVC(C=p['C'], dual=False, max_iter=10000, penalty='l2', loss='squared_hinge',
                       class_weight='balanced', random_state=seed)
     steps = [SimpleImputer(strategy='median', keep_empty_features=True)]
     if name != 'RF':
         steps.append(StandardScaler())
     return make_pipeline(*steps, m)
 
-def fit_predict(name, seed, Xtr, ytr, Xte, warn_log):
+def fit_predict(name, seed, Xtr, ytr, Xte, warn_log, params=None):
     with warnings.catch_warnings(record=True) as caught:
         warnings.simplefilter('always')
-        m = make_model(name, seed).fit(Xtr, ytr)
+        m = make_model(name, seed, params).fit(Xtr, ytr)
         if name == 'SVM':
             score = m.decision_function(Xte); pred = (score > 0).astype(int)
         else:
@@ -178,7 +182,9 @@ def init_worker():
     DATA['commits'] = load_commits()
 
 def run_task(task):
-    scenario, fold, name, seed, out_dir, per_traj = task
+    # Um 7º elemento opcional traz os hiperparâmetros (análise h); sem ele, valem os da versão defendida.
+    scenario, fold, name, seed, out_dir, per_traj = task[:6]
+    params = task[6] if len(task) > 6 else None
     out = Path(out_dir) / 'tasks' / f'{scenario}__{fold}__{name}__{seed}.json'
     if out.exists():
         return out.name, 'skip', 0.0
@@ -204,7 +210,7 @@ def run_task(task):
         chosen = [c for c, b in zip(cols, mask) if b]
         vals = []; t1 = time.perf_counter(); n_warn = len(warn_log)
         for tr, va in folds:
-            pred, _ = fit_predict(name, seed, dev.iloc[tr][chosen], dev.target.iloc[tr], dev.iloc[va][chosen], warn_log)
+            pred, _ = fit_predict(name, seed, dev.iloc[tr][chosen], dev.target.iloc[tr], dev.iloc[va][chosen], warn_log, params)
             vals.append(float(matthews_corrcoef(dev.target.iloc[va], pred)))
         rec = dict(mask=key, mcc=float(np.mean(vals)), folds=vals, seconds=time.perf_counter() - t1,
                    warnings=sorted(set(warn_log[n_warn:])))
@@ -220,7 +226,8 @@ def run_task(task):
         warn_log.extend(disk[r['mask']]['warnings'])
     full = tuple([1] * len(cols))
 
-    result = dict(scenario=scenario, fold=fold, model=name, seed=seed, per_trajectory_budget=per_traj,
+    result = dict(scenario=scenario, fold=fold, model=name, seed=seed, **({'params': params} if params is not None else {}),
+                  per_trajectory_budget=per_traj,
                   n_available=len(cols), selected=[c for c, b in zip(cols, best) if b],
                   selected_mask=''.join(map(str, best)), validation_mcc_selected=best_val,
                   # o conjunto completo é sempre o 1º início, logo está no rastro
@@ -232,7 +239,7 @@ def run_task(task):
     for treat, mask in [('full', full), ('hc', best)]:
         chosen = [c for c, b in zip(cols, mask) if b]
         t1 = time.perf_counter()
-        pred, score = fit_predict(name, seed, dev[chosen], dev.target, test[chosen], warn_log)
+        pred, score = fit_predict(name, seed, dev[chosen], dev.target, test[chosen], warn_log, params)
         secs = time.perf_counter() - t1
         m = metrics(test.target, pred, score); m['fit_predict_seconds'] = secs; m['n_features'] = len(chosen)
         if group_cols:
