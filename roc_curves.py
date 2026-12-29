@@ -1,0 +1,142 @@
+"""Curvas ROC a partir dos escores gravados em predictions/ (nenhum modelo é reajustado).
+
+Para cada cenário, classificador e tratamento (todos os atributos e seleção), cada tarefa dá uma curva ROC
+no seu teste externo: nas classes, o projeto deixado de fora; nos commits, o teste de 2017 a 2019. A curva da
+figura é a média vertical dessas curvas: a sensibilidade média em cada valor de uma grade de 201 pontos da
+taxa de falsos positivos (50 tarefas nas classes, 10 projetos × 5 sementes; 5 nos commits). A AUC informada
+é a média das AUC das tarefas, a mesma de tasks/, e não a área da curva média.
+
+Conferências:
+  - a AUC recalculada a partir de predictions/ coincide com a gravada em tasks/ (diferença até 1e-12);
+  - se os dados estiverem em data/, o vetor y gravado coincide com o rótulo dos dados, na mesma ordem.
+
+Uso: python roc_curves.py [results] [data]
+Saída: <results>/analysis/roc_curves.csv, <results>/analysis/roc_auc_check.csv, <results>/figures/fig_roc.png
+"""
+import json, sys
+from pathlib import Path
+import numpy as np
+import pandas as pd
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+import matplotlib.ticker
+import matplotlib.lines
+from sklearn.metrics import roc_auc_score, roc_curve
+
+ROOT = Path(__file__).resolve().parent
+RES = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / 'results'
+DATA = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / 'data'
+A = RES / 'analysis'; A.mkdir(parents=True, exist_ok=True)
+FIG = RES / 'figures'; FIG.mkdir(parents=True, exist_ok=True)
+sys.path.insert(0, str(ROOT))
+from run_experiment import VERSIONS
+
+MODELS = ['LR', 'RF', 'SVM']; SCEN = ['classes', 'commits']; TREAT = ['full', 'hc']
+GRID = np.linspace(0, 1, 201)
+TOL = 1e-12
+
+# Estilo de figures.py
+LABEL = {'LR': 'Regressão logística', 'RF': 'Floresta aleatória', 'SVM': 'SVM linear'}
+COLOR = {'LR': '#2a78d6', 'RF': '#eb6834', 'SVM': '#1baf7a'}
+INK, INK2, GRIDC = '#0b0b0b', '#52514e', '#e4e3df'
+SCEN_LABEL = {'classes': 'Classes (10 projetos)', 'commits': 'Commits (teste 2017–2019)'}
+TREAT_LABEL = {'full': 'Todos os atributos', 'hc': 'Seleção'}
+plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 9, 'axes.edgecolor': INK2,
+                     'axes.labelcolor': INK, 'xtick.color': INK2, 'ytick.color': INK2,
+                     'axes.spines.top': False, 'axes.spines.right': False})
+
+
+def rotulos_dos_dados():
+    """Rótulos do teste de cada tarefa, na ordem de run_experiment.py; None se data/ não existir."""
+    csv = DATA / 'commits' / 'apachejit_total.csv'
+    if not csv.exists():
+        return None
+    ref = {}
+    for project, version in VERSIONS.items():
+        d = pd.read_csv(DATA / 'classes' / f'{project}-{version}.csv')
+        ref[('classes', project)] = (d.bug > 0).astype(int).to_numpy()
+    j = pd.read_csv(csv, usecols=['year', 'buggy'])
+    ref[('commits', 'temporal')] = j[j.year >= 2017].buggy.astype(int).to_numpy()
+    return ref
+
+
+ref = rotulos_dos_dados()
+tasks = [json.loads(p.read_text()) for p in sorted((RES / 'tasks').glob('*.json'))]
+assert len(tasks) == 165, f'esperadas 165 tarefas, encontradas {len(tasks)}'
+
+check, curves = [], {}
+for r in tasks:
+    s, fold, m, seed = r['scenario'], r['fold'], r['model'], r['seed']
+    z = np.load(RES / 'predictions' / f'{s}__{fold}__{m}__{seed}.npz')
+    y = z['y']
+    if ref is not None:
+        assert np.array_equal(y, ref[(s, fold)]), f'y difere dos dados: {s}/{fold}/{m}/{seed}'
+    for t in TREAT:
+        score = z[f'{t}_score']
+        assert len(score) == len(y) == r[t]['n']
+        auc = roc_auc_score(y, score)
+        diff = abs(auc - r[t]['auc'])
+        assert diff <= TOL, f'AUC difere de tasks/: {s}/{fold}/{m}/{seed}/{t} ({diff})'
+        check.append(dict(scenario=s, fold=fold, model=m, seed=seed, treatment=t,
+                          auc_tasks=r[t]['auc'], auc_predictions=auc, diff=diff))
+        fpr, tpr, _ = roc_curve(y, score)
+        tpr_grid = np.interp(GRID, fpr, tpr)
+        tpr_grid[0] = 0.0
+        curves.setdefault((s, m, t), []).append(tpr_grid)
+
+check = pd.DataFrame(check)
+check.to_csv(A / 'roc_auc_check.csv', index=False)
+
+rows = []
+for (s, m, t), lst in curves.items():
+    mat = np.vstack(lst)
+    auc = check[(check.scenario == s) & (check.model == m) & (check.treatment == t)].auc_tasks
+    for x, mean, sd in zip(GRID, mat.mean(axis=0), mat.std(axis=0, ddof=1)):
+        rows.append(dict(scenario=s, model=m, treatment=t, n_tasks=len(lst), fpr=round(x, 4),
+                         tpr_mean=mean, tpr_sd=sd, auc_mean_tasks=auc.mean()))
+roc = pd.DataFrame(rows).sort_values(['scenario', 'model', 'treatment', 'fpr'])
+roc.round(6).to_csv(A / 'roc_curves.csv', index=False)
+
+
+def br(v, _=None):
+    return f'{v:g}'.replace('.', ',')
+
+
+fig, axes = plt.subplots(2, 3, figsize=(7.2, 5.3), sharex=True, sharey=True, layout='constrained')
+for i, s in enumerate(SCEN):
+    for k, m in enumerate(MODELS):
+        ax = axes[i, k]
+        ax.plot([0, 1], [0, 1], color=GRIDC, lw=1, zorder=1)
+        ax.grid(color=GRIDC, lw=0.6, zorder=0)
+        auc = {}
+        for t in TREAT:
+            g = roc[(roc.scenario == s) & (roc.model == m) & (roc.treatment == t)]
+            auc[t] = f'{g.auc_mean_tasks.iloc[0]:.3f}'.replace('.', ',')
+            if t == 'full':
+                ax.plot(g.fpr, g.tpr_mean, color=INK2, lw=1.4, ls=(0, (4, 2)), zorder=3)
+            else:
+                ax.plot(g.fpr, g.tpr_mean, color=COLOR[m], lw=1.8, zorder=4)
+        # Canto inferior direito: abaixo da diagonal, onde nenhuma curva passa.
+        ax.text(0.97, 0.04, f'AUC média\n{TREAT_LABEL["full"]}: {auc["full"]}\n{TREAT_LABEL["hc"]}: {auc["hc"]}',
+                ha='right', va='bottom', fontsize=7, color=INK, linespacing=1.35)
+        ax.set_xlim(0, 1); ax.set_ylim(0, 1); ax.set_aspect('equal')
+        ax.set_xticks([0, 0.5, 1]); ax.set_yticks([0, 0.5, 1])
+        ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(br))
+        ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(br))
+        if i == 0:
+            ax.set_title(LABEL[m], fontsize=9.5, color=INK, loc='left')
+    axes[i, 0].set_ylabel(f'{SCEN_LABEL[s]}\nTaxa de verdadeiros positivos', fontsize=8.5)
+handles = [matplotlib.lines.Line2D([], [], color=INK2, lw=1.4, ls=(0, (4, 2))),
+           matplotlib.lines.Line2D([], [], color=INK, lw=1.8)]
+fig.legend(handles, [TREAT_LABEL['full'], f'{TREAT_LABEL["hc"]} (cor do classificador)'], loc='outside upper center',
+           ncols=2, frameon=False, fontsize=8, handlelength=2.6, labelcolor=INK)
+fig.supxlabel('Taxa de falsos positivos', fontsize=9, color=INK)
+fig.savefig(FIG / 'fig_roc.png', dpi=300, facecolor='white'); plt.close(fig)
+
+print(f'{len(check)} AUC conferidas contra tasks/; maior diferença {check["diff"].max():.2e}')
+print('Rótulos conferidos contra data/' if ref is not None else 'data/ ausente: rótulos não conferidos')
+summary = roc.groupby(['scenario', 'model', 'treatment']).agg(n_tasks=('n_tasks', 'first'),
+                                                               auc_mean_tasks=('auc_mean_tasks', 'first'))
+print(summary.round(4).to_string())
+print('Saídas:', A / 'roc_curves.csv', A / 'roc_auc_check.csv', FIG / 'fig_roc.png')
