@@ -4,7 +4,7 @@
 
 **Seleção de atributos por Hill Climbing na predição de defeitos de software, nos níveis de classe e de commit**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24258042.svg)](https://doi.org/10.5281/zenodo.24258042)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25755992.svg)](https://doi.org/10.5281/zenodo.25755992)
 [![Versão](https://img.shields.io/github/v/release/lucasrbsouza/tcc-selecao-atributos-predicao-defeitos?label=vers%C3%A3o)](https://github.com/lucasrbsouza/tcc-selecao-atributos-predicao-defeitos/releases)
 [![Python 3.12 | 3.13](https://img.shields.io/badge/python-3.12%20%7C%203.13-3776AB)](#instalação)
 [![Licença: GPL-3.0](https://img.shields.io/badge/licen%C3%A7a-GPL--3.0-blue)](LICENSE)
@@ -247,14 +247,15 @@ Ao usar os dados, cite os autores originais:
 
 ## Como citar
 
-Versão 2.0.0, a versão final do TCC: o DOI desta versão está na página do DOI conceito
-[10.5281/zenodo.24258042](https://doi.org/10.5281/zenodo.24258042), que sempre aponta para a versão mais recente.
-Versão 1.2.0, apresentada na defesa: [10.5281/zenodo.24295861](https://doi.org/10.5281/zenodo.24295861). A página
-de cada versão no Zenodo traz a referência completa e permite exportá-la em vários formatos.
+Versão 2.0.0, a versão final do TCC: [10.5281/zenodo.25755992](https://doi.org/10.5281/zenodo.25755992).
+Versão 1.2.0, apresentada na defesa: [10.5281/zenodo.24295861](https://doi.org/10.5281/zenodo.24295861).
+Para citar sem fixar uma versão, use o DOI conceito [10.5281/zenodo.24258042](https://doi.org/10.5281/zenodo.24258042),
+que sempre aponta para a versão mais recente. A página de cada versão no Zenodo traz a referência completa e
+permite exportá-la em vários formatos.
 
 | Versão | DOI | Mudanças |
 |---|---|---|
-| [2.0.0](https://github.com/lucasrbsouza/tcc-selecao-atributos-predicao-defeitos/releases/tag/v2.0.0) | ver o DOI conceito | Versão final: sementes geradas por método documentado, análise principal e análises (e) a (g) refeitas em `results_final/`, análise (h), curvas ROC e contagem de `fix`. |
+| [2.0.0](https://github.com/lucasrbsouza/tcc-selecao-atributos-predicao-defeitos/releases/tag/v2.0.0) | [10.5281/zenodo.25755992](https://doi.org/10.5281/zenodo.25755992) | Versão final: sementes geradas por método documentado, análise principal e análises (e) a (g) refeitas em `results_final/`, análise (h), curvas ROC e contagem de `fix`. |
 | [1.2.0](https://github.com/lucasrbsouza/tcc-selecao-atributos-predicao-defeitos/releases/tag/v1.2.0) | [10.5281/zenodo.24295861](https://doi.org/10.5281/zenodo.24295861) | Acrescentou a análise a posteriori (g). Versão apresentada na defesa. |
 | [1.1.0](https://github.com/lucasrbsouza/tcc-selecao-atributos-predicao-defeitos/releases/tag/v1.1.0) | [10.5281/zenodo.24295160](https://doi.org/10.5281/zenodo.24295160) | Acrescentou a análise a posteriori (f). |
 | [1.0.0](https://github.com/lucasrbsouza/tcc-selecao-atributos-predicao-defeitos/releases/tag/v1.0.0) | [10.5281/zenodo.24258043](https://doi.org/10.5281/zenodo.24258043) | Primeira versão publicada. |
