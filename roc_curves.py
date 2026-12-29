@@ -17,11 +17,19 @@ sensibilidade); a curva mostra os demais limiares possíveis. Na figura principa
 nas classes, a média dos pontos de projetos com prevalências muito diferentes não cai sobre a curva média, e os
 pontos são mostrados por projeto nas figuras do apêndice.
 
+Mesmo número de falsos positivos (commits): o modelo com todos os atributos no limiar que dá o mesmo número de falsos
+positivos que a seleção tem no limiar fixo, com o MCC e a sensibilidade nesse limiar, em média nas cinco sementes.
+É um diagnóstico descritivo no teste: separa o ganho de MCC da seleção na parte que viria só da mudança do ponto de
+operação e na diferença de ordenação entre os dois modelos nesse ponto. Na floresta, os escores em degraus
+(frações das 100 árvores) têm empates, e o número de falsos positivos obtido (fp_full_matched) pode ficar abaixo
+do da seleção.
+
 Apêndice (classes): uma figura por classificador, com um painel por projeto de teste; em cada painel, a curva é a
 média vertical das cinco sementes, e a AUC informada é a média das AUC das cinco tarefas.
 
 Uso: python roc_curves.py [results_final] [data]
-Saída: <results>/analysis/roc_curves.csv, roc_auc_check.csv, roc_operating_points.csv, roc_curves_classes_by_project.csv;
+Saída: <results>/analysis/roc_curves.csv, roc_auc_check.csv, roc_operating_points.csv, roc_full_at_selection_fp.csv,
+roc_curves_classes_by_project.csv;
 <results>/figures/fig_roc.png e fig_roc_classes_LR.png, fig_roc_classes_RF.png, fig_roc_classes_SVM.png
 """
 import json, sys
@@ -122,6 +130,41 @@ op = ops.groupby(['scenario', 'model', 'treatment']).agg(n_tasks=('fpr', 'size')
                                                           tpr_mean=('tpr', 'mean'), fp_mean=('fp', 'mean'),
                                                           tp_mean=('tp', 'mean')).reset_index()
 op.round(6).to_csv(A / 'roc_operating_points.csv', index=False)
+
+
+def mcc(tp, fp, tn, fn):
+    den = np.sqrt(float(tp + fp) * (tp + fn) * (tn + fp) * (tn + fn))
+    return (tp * tn - fp * fn) / den if den > 0 else 0.0
+
+
+# Commits: o modelo com todos os atributos no limiar que dá o mesmo número de falsos positivos que a seleção tem no
+# limiar fixo. Diagnóstico descritivo no teste, sem nenhuma escolha de modelo: separa o ganho de MCC da seleção na
+# parte que viria só do deslocamento do ponto de operação (o completo nesse limiar) e na diferença entre as duas
+# ordenações nesse ponto.
+mf = []
+for r in tasks:
+    if r['scenario'] != 'commits':
+        continue
+    z = np.load(RES / 'predictions' / f"commits__{r['fold']}__{r['model']}__{r['seed']}.npz")
+    y = z['y'] == 1
+    for t in TREAT:
+        c = r[t]
+        assert abs(mcc(c['tp'], c['fp'], c['tn'], c['fn']) - c['mcc']) <= TOL
+    k = r['hc']['fp']
+    neg = np.sort(z['full_score'][~y])[::-1]          # escores dos negativos, do maior para o menor
+    pred = z['full_score'] > neg[k] if k < len(neg) else np.ones(len(y), dtype=bool)
+    tp, fp = int((pred & y).sum()), int((pred & ~y).sum())
+    fn, tn = int((~pred & y).sum()), int((~pred & ~y).sum())
+    mf.append(dict(model=r['model'], seed=r['seed'], fp_full_fixed=r['full']['fp'], mcc_full_fixed=r['full']['mcc'],
+                   fp_hc=k, mcc_hc=r['hc']['mcc'], fp_full_matched=fp, tpr_full_matched=tp / (tp + fn),
+                   tpr_hc=r['hc']['tp'] / (r['hc']['tp'] + r['hc']['fn']), mcc_full_matched=mcc(tp, fp, tn, fn)))
+mf = pd.DataFrame(mf)
+mf = mf.groupby('model').agg(n_tasks=('seed', 'size'), fp_full_fixed=('fp_full_fixed', 'mean'),
+                             mcc_full_fixed=('mcc_full_fixed', 'mean'), fp_hc=('fp_hc', 'mean'),
+                             fp_full_matched=('fp_full_matched', 'mean'), tpr_hc=('tpr_hc', 'mean'),
+                             tpr_full_matched=('tpr_full_matched', 'mean'), mcc_hc=('mcc_hc', 'mean'),
+                             mcc_full_matched=('mcc_full_matched', 'mean')).reset_index()
+mf.round(6).to_csv(A / 'roc_full_at_selection_fp.csv', index=False)
 pp = []
 for (fold, m, t), lst in proj.items():
     mat = np.vstack([g for g, _ in lst])
@@ -213,4 +256,4 @@ print(summary.round(4).to_string())
 print('Pontos de operação no limiar fixo (média das tarefas):')
 print(op.round(4).to_string(index=False))
 print('Saídas:', A / 'roc_curves.csv', A / 'roc_auc_check.csv', A / 'roc_operating_points.csv',
-      A / 'roc_curves_classes_by_project.csv', FIG / 'fig_roc.png', *(FIG / f'fig_roc_classes_{m}.png' for m in MODELS))
+      A / 'roc_full_at_selection_fp.csv', A / 'roc_curves_classes_by_project.csv', FIG / 'fig_roc.png', *(FIG / f'fig_roc_classes_{m}.png' for m in MODELS))
