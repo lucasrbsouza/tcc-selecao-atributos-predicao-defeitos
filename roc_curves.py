@@ -10,7 +10,7 @@ Conferências:
   - a AUC recalculada a partir de predictions/ coincide com a gravada em tasks/ (diferença até 1e-12);
   - se os dados estiverem em data/, o vetor y gravado coincide com o rótulo dos dados, na mesma ordem.
 
-Uso: python roc_curves.py [results] [data]
+Uso: python roc_curves.py [results_final] [data]
 Saída: <results>/analysis/roc_curves.csv, <results>/analysis/roc_auc_check.csv, <results>/figures/fig_roc.png
 """
 import json, sys
@@ -25,7 +25,7 @@ import matplotlib.lines
 from sklearn.metrics import roc_auc_score, roc_curve
 
 ROOT = Path(__file__).resolve().parent
-RES = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / 'results'
+RES = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / 'results_final'
 DATA = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / 'data'
 A = RES / 'analysis'; A.mkdir(parents=True, exist_ok=True)
 FIG = RES / 'figures'; FIG.mkdir(parents=True, exist_ok=True)

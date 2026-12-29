@@ -7,7 +7,7 @@ O identificador é a coluna `project` (por exemplo, apache/hadoop); a família s
 Para cada identificador e período: número de commits, de commits com `fix` verdadeiro e de commits com `buggy`
 verdadeiro (rótulo usado no experimento). As linhas "(total)" somam todos os identificadores.
 
-Uso: python count_fix.py [results] [data]
+Uso: python count_fix.py [results_final] [data]
 Saída: <results>/analysis/fix_by_identifier_period.csv
 """
 import sys
@@ -15,7 +15,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent
-RES = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / 'results'
+RES = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / 'results_final'
 DATA = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / 'data'
 A = RES / 'analysis'; A.mkdir(parents=True, exist_ok=True)
 sys.path.insert(0, str(ROOT))
