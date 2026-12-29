@@ -4,7 +4,7 @@
 
 **Seleção de atributos por Hill Climbing na predição de defeitos de software, nos níveis de classe e de commit**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25755992.svg)](https://doi.org/10.5281/zenodo.25755992)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25767734.svg)](https://doi.org/10.5281/zenodo.25767734)
 [![Versão](https://img.shields.io/github/v/release/lucasrbsouza/tcc-selecao-atributos-predicao-defeitos?label=vers%C3%A3o)](https://github.com/lucasrbsouza/tcc-selecao-atributos-predicao-defeitos/releases)
 [![Python 3.12 | 3.13](https://img.shields.io/badge/python-3.12%20%7C%203.13-3776AB)](#instalação)
 [![Licença: GPL-3.0](https://img.shields.io/badge/licen%C3%A7a-GPL--3.0-blue)](LICENSE)
@@ -28,7 +28,7 @@ e a discussão estão no texto do TCC; este arquivo trata da organização do pa
 
 O pacote guarda duas execuções completas:
 
-- **Versão final (2.0.0), em [`results_final/`](results_final):** é a usada no texto final do TCC. Na defesa, em
+- **Versão final (2.0.1), em [`results_final/`](results_final):** é a usada no texto final do TCC. Na defesa, em
   16/12/2026, a banca pediu que as sementes 101, 202, 303, 404 e 505 fossem trocadas por sementes escolhidas com um
   método documentado. As sementes novas foram geradas uma única vez por [`make_seeds.py`](make_seeds.py) e estão em
   [`seeds_final.json`](seeds_final.json). A análise principal e as análises (e), (f) e (g) foram refeitas com elas, e
@@ -247,7 +247,7 @@ Ao usar os dados, cite os autores originais:
 
 ## Como citar
 
-Versão 2.0.0, a versão final do TCC: [10.5281/zenodo.25755992](https://doi.org/10.5281/zenodo.25755992).
+Versão 2.0.1, a versão final do TCC: [10.5281/zenodo.25767734](https://doi.org/10.5281/zenodo.25767734).
 Versão 1.2.0, apresentada na defesa: [10.5281/zenodo.24295861](https://doi.org/10.5281/zenodo.24295861).
 Para citar sem fixar uma versão, use o DOI conceito [10.5281/zenodo.24258042](https://doi.org/10.5281/zenodo.24258042),
 que sempre aponta para a versão mais recente. A página de cada versão no Zenodo traz a referência completa e
@@ -255,7 +255,8 @@ permite exportá-la em vários formatos.
 
 | Versão | DOI | Mudanças |
 |---|---|---|
-| [2.0.0](https://github.com/lucasrbsouza/tcc-selecao-atributos-predicao-defeitos/releases/tag/v2.0.0) | [10.5281/zenodo.25755992](https://doi.org/10.5281/zenodo.25755992) | Versão final: sementes geradas por método documentado, análise principal e análises (e) a (g) refeitas em `results_final/`, análise (h), curvas ROC e contagem de `fix`. |
+| [2.0.1](https://github.com/lucasrbsouza/tcc-selecao-atributos-predicao-defeitos/releases/tag/v2.0.1) | [10.5281/zenodo.25767734](https://doi.org/10.5281/zenodo.25767734) | Versão final do TCC: acrescentou às curvas ROC o ponto de operação no limiar fixo, o MCC do modelo completo com os falsos positivos da seleção e as curvas por projeto das classes. |
+| [2.0.0](https://github.com/lucasrbsouza/tcc-selecao-atributos-predicao-defeitos/releases/tag/v2.0.0) | [10.5281/zenodo.25755992](https://doi.org/10.5281/zenodo.25755992) | Sementes geradas por método documentado, análise principal e análises (e) a (g) refeitas em `results_final/`, análise (h), curvas ROC e contagem de `fix`. |
 | [1.2.0](https://github.com/lucasrbsouza/tcc-selecao-atributos-predicao-defeitos/releases/tag/v1.2.0) | [10.5281/zenodo.24295861](https://doi.org/10.5281/zenodo.24295861) | Acrescentou a análise a posteriori (g). Versão apresentada na defesa. |
 | [1.1.0](https://github.com/lucasrbsouza/tcc-selecao-atributos-predicao-defeitos/releases/tag/v1.1.0) | [10.5281/zenodo.24295160](https://doi.org/10.5281/zenodo.24295160) | Acrescentou a análise a posteriori (f). |
 | [1.0.0](https://github.com/lucasrbsouza/tcc-selecao-atributos-predicao-defeitos/releases/tag/v1.0.0) | [10.5281/zenodo.24258043](https://doi.org/10.5281/zenodo.24258043) | Primeira versão publicada. |
