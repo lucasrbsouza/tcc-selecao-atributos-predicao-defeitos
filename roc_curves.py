@@ -10,8 +10,19 @@ Conferências:
   - a AUC recalculada a partir de predictions/ coincide com a gravada em tasks/ (diferença até 1e-12);
   - se os dados estiverem em data/, o vetor y gravado coincide com o rótulo dos dados, na mesma ordem.
 
+Ponto de operação: a taxa de falsos positivos e a sensibilidade no limiar fixo (probabilidade maior que 0,5 na
+regressão logística e na floresta; escore maior que 0 na SVM), calculadas a partir da matriz de confusão de cada
+tarefa e promediadas entre as tarefas, como as curvas. É o ponto das métricas das tabelas (MCC, precisão e
+sensibilidade); a curva mostra os demais limiares possíveis. Na figura principal, os pontos aparecem só nos commits:
+nas classes, a média dos pontos de projetos com prevalências muito diferentes não cai sobre a curva média, e os
+pontos são mostrados por projeto nas figuras do apêndice.
+
+Apêndice (classes): uma figura por classificador, com um painel por projeto de teste; em cada painel, a curva é a
+média vertical das cinco sementes, e a AUC informada é a média das AUC das cinco tarefas.
+
 Uso: python roc_curves.py [results_final] [data]
-Saída: <results>/analysis/roc_curves.csv, <results>/analysis/roc_auc_check.csv, <results>/figures/fig_roc.png
+Saída: <results>/analysis/roc_curves.csv, roc_auc_check.csv, roc_operating_points.csv, roc_curves_classes_by_project.csv;
+<results>/figures/fig_roc.png e fig_roc_classes_LR.png, fig_roc_classes_RF.png, fig_roc_classes_SVM.png
 """
 import json, sys
 from pathlib import Path
@@ -65,7 +76,7 @@ ref = rotulos_dos_dados()
 tasks = [json.loads(p.read_text()) for p in sorted((RES / 'tasks').glob('*.json'))]
 assert len(tasks) == 165, f'esperadas 165 tarefas, encontradas {len(tasks)}'
 
-check, curves = [], {}
+check, curves, ops, proj = [], {}, [], {}
 for r in tasks:
     s, fold, m, seed = r['scenario'], r['fold'], r['model'], r['seed']
     z = np.load(RES / 'predictions' / f'{s}__{fold}__{m}__{seed}.npz')
@@ -84,6 +95,14 @@ for r in tasks:
         tpr_grid = np.interp(GRID, fpr, tpr)
         tpr_grid[0] = 0.0
         curves.setdefault((s, m, t), []).append(tpr_grid)
+        # ponto de operação no limiar fixo, a partir da matriz de confusão gravada em tasks/
+        c = r[t]
+        pred = z[f'{t}_pred']
+        assert int(((pred == 1) & (y == 0)).sum()) == c['fp'] and int(((pred == 1) & (y == 1)).sum()) == c['tp']
+        ops.append(dict(scenario=s, fold=fold, model=m, seed=seed, treatment=t, fpr=c['fp'] / (c['fp'] + c['tn']),
+                        tpr=c['tp'] / (c['tp'] + c['fn']), fp=c['fp'], tp=c['tp'], tn=c['tn'], fn=c['fn']))
+        if s == 'classes':
+            proj.setdefault((fold, m, t), []).append((tpr_grid, r[t]['auc']))
 
 check = pd.DataFrame(check)
 check.to_csv(A / 'roc_auc_check.csv', index=False)
@@ -97,6 +116,20 @@ for (s, m, t), lst in curves.items():
                          tpr_mean=mean, tpr_sd=sd, auc_mean_tasks=auc.mean()))
 roc = pd.DataFrame(rows).sort_values(['scenario', 'model', 'treatment', 'fpr'])
 roc.round(6).to_csv(A / 'roc_curves.csv', index=False)
+
+ops = pd.DataFrame(ops)
+op = ops.groupby(['scenario', 'model', 'treatment']).agg(n_tasks=('fpr', 'size'), fpr_mean=('fpr', 'mean'),
+                                                          tpr_mean=('tpr', 'mean'), fp_mean=('fp', 'mean'),
+                                                          tp_mean=('tp', 'mean')).reset_index()
+op.round(6).to_csv(A / 'roc_operating_points.csv', index=False)
+pp = []
+for (fold, m, t), lst in proj.items():
+    mat = np.vstack([g for g, _ in lst])
+    for x, mean in zip(GRID, mat.mean(axis=0)):
+        pp.append(dict(fold=fold, model=m, treatment=t, n_tasks=len(lst), fpr=round(x, 4), tpr_mean=mean,
+                       auc_mean_tasks=float(np.mean([a for _, a in lst]))))
+pp = pd.DataFrame(pp).sort_values(['model', 'fold', 'treatment', 'fpr'])
+pp.round(6).to_csv(A / 'roc_curves_classes_by_project.csv', index=False)
 
 
 def br(v, _=None):
@@ -113,10 +146,15 @@ for i, s in enumerate(SCEN):
         for t in TREAT:
             g = roc[(roc.scenario == s) & (roc.model == m) & (roc.treatment == t)]
             auc[t] = f'{g.auc_mean_tasks.iloc[0]:.3f}'.replace('.', ',')
+            o = op[(op.scenario == s) & (op.model == m) & (op.treatment == t)].iloc[0]
             if t == 'full':
                 ax.plot(g.fpr, g.tpr_mean, color=INK2, lw=1.4, ls=(0, (4, 2)), zorder=3)
+                if s == 'commits':   # nas classes, os pontos são mostrados por projeto, nas figuras do apêndice
+                    ax.plot(o.fpr_mean, o.tpr_mean, 'o', ms=6.5, mfc='white', mec=INK2, mew=1.5, zorder=5)
             else:
                 ax.plot(g.fpr, g.tpr_mean, color=COLOR[m], lw=1.8, zorder=4)
+                if s == 'commits':
+                    ax.plot(o.fpr_mean, o.tpr_mean, 'o', ms=6.5, mfc=COLOR[m], mec='white', mew=1.5, zorder=6)
         # Canto inferior direito: abaixo da diagonal, onde nenhuma curva passa.
         ax.text(0.97, 0.04, f'AUC média\n{TREAT_LABEL["full"]}: {auc["full"]}\n{TREAT_LABEL["hc"]}: {auc["hc"]}',
                 ha='right', va='bottom', fontsize=7, color=INK, linespacing=1.35)
@@ -128,15 +166,51 @@ for i, s in enumerate(SCEN):
             ax.set_title(LABEL[m], fontsize=9.5, color=INK, loc='left')
     axes[i, 0].set_ylabel(f'{SCEN_LABEL[s]}\nTaxa de verdadeiros positivos', fontsize=8.5)
 handles = [matplotlib.lines.Line2D([], [], color=INK2, lw=1.4, ls=(0, (4, 2))),
-           matplotlib.lines.Line2D([], [], color=INK, lw=1.8)]
-fig.legend(handles, [TREAT_LABEL['full'], f'{TREAT_LABEL["hc"]} (cor do classificador)'], loc='outside upper center',
-           ncols=2, frameon=False, fontsize=8, handlelength=2.6, labelcolor=INK)
+           matplotlib.lines.Line2D([], [], color=INK, lw=1.8),
+           matplotlib.lines.Line2D([], [], ls='', marker='o', ms=6.5, mfc='white', mec=INK2, mew=1.5)]
+fig.legend(handles, [TREAT_LABEL['full'], f'{TREAT_LABEL["hc"]} (cor do classificador)',
+                     'Limiar fixo (ponto cheio: seleção)'], loc='outside upper center',
+           ncols=3, frameon=False, fontsize=8, handlelength=2.6, labelcolor=INK)
 fig.supxlabel('Taxa de falsos positivos', fontsize=9, color=INK)
 fig.savefig(FIG / 'fig_roc.png', dpi=300, facecolor='white'); plt.close(fig)
+
+PROJ = {'ant': 'Ant', 'camel': 'Camel', 'ivy': 'Ivy', 'jedit': 'jEdit', 'log4j': 'Log4j', 'lucene': 'Lucene',
+        'synapse': 'Synapse', 'velocity': 'Velocity', 'xalan': 'Xalan', 'xerces': 'Xerces'}
+for m in MODELS:
+    fig, axes = plt.subplots(2, 5, figsize=(7.2, 3.6), sharex=True, sharey=True, layout='constrained')
+    for ax, fold in zip(axes.ravel(), VERSIONS):
+        ax.plot([0, 1], [0, 1], color=GRIDC, lw=0.8, zorder=1)
+        ax.grid(color=GRIDC, lw=0.5, zorder=0)
+        txt = []
+        for t in TREAT:
+            g = pp[(pp.fold == fold) & (pp.model == m) & (pp.treatment == t)]
+            o = ops[(ops.scenario == 'classes') & (ops.fold == fold) & (ops.model == m) & (ops.treatment == t)]
+            if t == 'full':
+                ax.plot(g.fpr, g.tpr_mean, color=INK2, lw=1.0, ls=(0, (3, 1.5)), zorder=3)
+                ax.plot(o.fpr.mean(), o.tpr.mean(), 'o', ms=4.5, mfc='white', mec=INK2, mew=1.1, zorder=5)
+            else:
+                ax.plot(g.fpr, g.tpr_mean, color=COLOR[m], lw=1.3, zorder=4)
+                ax.plot(o.fpr.mean(), o.tpr.mean(), 'o', ms=4.5, mfc=COLOR[m], mec='white', mew=1.1, zorder=6)
+            txt.append(f'{g.auc_mean_tasks.iloc[0]:.3f}'.replace('.', ','))
+        ax.text(0.96, 0.04, f'AUC\n{txt[0]} / {txt[1]}', ha='right', va='bottom', fontsize=6, color=INK, linespacing=1.3)
+        ax.set_title(PROJ[fold], fontsize=7.5, color=INK, loc='left', pad=2)
+        ax.set_xlim(0, 1); ax.set_ylim(0, 1); ax.set_aspect('equal')
+        ax.set_xticks([0, 0.5, 1]); ax.set_yticks([0, 0.5, 1]); ax.tick_params(labelsize=6.5)
+        ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(br))
+        ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(br))
+    fig.legend(handles, [TREAT_LABEL['full'], f'{TREAT_LABEL["hc"]} ({LABEL[m].lower() if m != "SVM" else "SVM linear"})',
+                         'Limiar fixo (ponto cheio: seleção)'], loc='outside upper center', ncols=3, frameon=False,
+               fontsize=7, handlelength=2.4, labelcolor=INK)
+    fig.supxlabel('Taxa de falsos positivos', fontsize=8, color=INK)
+    fig.supylabel('Taxa de verdadeiros positivos', fontsize=8, color=INK)
+    fig.savefig(FIG / f'fig_roc_classes_{m}.png', dpi=300, facecolor='white'); plt.close(fig)
 
 print(f'{len(check)} AUC conferidas contra tasks/; maior diferença {check["diff"].max():.2e}')
 print('Rótulos conferidos contra data/' if ref is not None else 'data/ ausente: rótulos não conferidos')
 summary = roc.groupby(['scenario', 'model', 'treatment']).agg(n_tasks=('n_tasks', 'first'),
                                                                auc_mean_tasks=('auc_mean_tasks', 'first'))
 print(summary.round(4).to_string())
-print('Saídas:', A / 'roc_curves.csv', A / 'roc_auc_check.csv', FIG / 'fig_roc.png')
+print('Pontos de operação no limiar fixo (média das tarefas):')
+print(op.round(4).to_string(index=False))
+print('Saídas:', A / 'roc_curves.csv', A / 'roc_auc_check.csv', A / 'roc_operating_points.csv',
+      A / 'roc_curves_classes_by_project.csv', FIG / 'fig_roc.png', *(FIG / f'fig_roc_classes_{m}.png' for m in MODELS))

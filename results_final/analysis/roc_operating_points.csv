@@ -1,0 +1,13 @@
+scenario,model,treatment,n_tasks,fpr_mean,tpr_mean,fp_mean,tp_mean
+classes,LR,full,50,0.291125,0.462451,84.6,111.3
+classes,LR,hc,50,0.271021,0.430359,75.06,102.56
+classes,RF,full,50,0.301145,0.419267,105.02,69.92
+classes,RF,hc,50,0.321348,0.391224,104.9,68.78
+classes,SVM,full,50,0.285852,0.459178,85.2,106.9
+classes,SVM,hc,50,0.248175,0.41809,74.02,100.3
+commits,LR,full,5,0.285844,0.658646,6944.0,3832.0
+commits,LR,hc,5,0.22665,0.601581,5506.0,3500.0
+commits,RF,full,5,0.150545,0.532554,3657.2,3098.4
+commits,RF,hc,5,0.151105,0.530835,3670.8,3088.4
+commits,SVM,full,5,0.291195,0.653145,7074.0,3800.0
+commits,SVM,hc,5,0.217198,0.57078,5276.4,3320.8

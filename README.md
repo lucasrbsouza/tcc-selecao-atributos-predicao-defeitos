@@ -189,7 +189,7 @@ recalcular tudo do zero, troque `results_final` por uma pasta nova em todos os c
 | [`analyze_nohadoop.py`](analyze_nohadoop.py) | Comparação da análise (g) com a análise principal e com o recálculo (c) (saídas em `analysis/nohadoop_*.csv`). |
 | [`run_tuning.py`](run_tuning.py) | Análise (h): ajuste dos hiperparâmetros na grade, só com as validações internas, e as 165 buscas com os modelos ajustados, nas etapas `conferencia`, `ajuste`, `projecao` e `busca`. |
 | [`analyze_tuning.py`](analyze_tuning.py) | Tabelas da análise (h) (saídas em `tuning/analysis/`). |
-| [`roc_curves.py`](roc_curves.py) | Curvas ROC a partir das previsões gravadas, com a conferência das AUC contra os registros das tarefas. |
+| [`roc_curves.py`](roc_curves.py) | Curvas ROC a partir das previsões gravadas: curvas médias por cenário, ponto de operação no limiar fixo e curvas por projeto das classes, com a conferência das AUC contra os registros das tarefas. |
 | [`count_fix.py`](count_fix.py) | Contagem de commits com `fix` e com `buggy` verdadeiros por identificador e por período (desenvolvimento e teste). |
 | [`check_baseline.py`](check_baseline.py) | Confere que a linha de base determinística (LR e SVM com todos os atributos) da versão final coincide com a da defendida. |
 | [`fix_cache.py`](fix_cache.py) | Prepara o cache de avaliações para retomar uma execução interrompida. |
@@ -212,8 +212,8 @@ recalcular tudo do zero, troque `results_final` por uma pasta nova em todos os c
 | [`results_final/tasks/`](results_final/tasks) | Um JSON por (cenário, rodada, modelo, semente): subconjunto escolhido, trajetórias, rastro da busca e métricas externas. |
 | [`results_final/eval_cache/`](results_final/eval_cache) | Cada avaliação de candidato: MCC em cada divisão interna e tempo. |
 | [`results_final/predictions/`](results_final/predictions) | Previsões e escores no teste externo, com e sem seleção. |
-| [`results_final/analysis/`](results_final/analysis) | Tabelas usadas no texto, inclusive `roc_curves.csv`, `roc_auc_check.csv` e `fix_by_identifier_period.csv`. |
-| [`results_final/figures/`](results_final/figures) | Figuras, inclusive as curvas ROC (`fig_roc.png`). |
+| [`results_final/analysis/`](results_final/analysis) | Tabelas usadas no texto, inclusive `roc_curves.csv`, `roc_auc_check.csv`, `roc_operating_points.csv`, `roc_curves_classes_by_project.csv` e `fix_by_identifier_period.csv`. |
+| [`results_final/figures/`](results_final/figures) | Figuras, inclusive as curvas ROC (`fig_roc.png` e, por projeto das classes, `fig_roc_classes_LR.png`, `fig_roc_classes_RF.png` e `fig_roc_classes_SVM.png`). |
 | [`results_final/environment.json`](results_final/environment.json), [`results_final/run.log`](results_final/run.log) | Ambiente e registro da execução. |
 | [`results_final/check_baseline.txt`](results_final/check_baseline.txt) | Saída de `check_baseline.py`. |
 | [`results_final/alternatives/`](results_final/alternatives) | Resultados da análise (e). |
